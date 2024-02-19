@@ -3,11 +3,11 @@
 
 ## Members
 ### Max
-* [*Github*](https://github.com/M4xp0w3rg4m3s)
+* [*Github - Max*](https://github.com/M4xp0w3rg4m3s)
 * *responsibilities*
 
 ### Guillem
-* [*Github*](https://github.com/GuillemDev)
+* [*Github - Guillem*](https://github.com/GuillemDev)
 * *responsibilities*
 
 ## Team photo
