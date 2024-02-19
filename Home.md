@@ -14,7 +14,7 @@
 
 # Vampire Killers
 ## Game Title
-![Vampire Killers Title](https://upload.wikimedia.org/wikipedia/fr/d/df/Vampire_Killer_Logo.gif)
+![Vampire Killers Title](https://upload.wikimedia.org/wikipedia/fr/d/df/Vampire_Killer_Logo.png)
 ## Description
 ## Screenshots
 ![](https://i0.wp.com/codigoespagueti.com/wp-content/uploads/2022/07/Castlevania-Que-es-el-Vampire-Killer.jpg)
