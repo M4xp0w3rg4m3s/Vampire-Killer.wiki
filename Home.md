@@ -19,7 +19,7 @@
 ### Screenshots
 
 # Index
-1. **General Analysis**  Link to [feature map]()
+1. **General Analysis**  Link to [General Analysis](https://github.com/M4xp0w3rg4m3s/Vampire-Killers/wiki/General-Analysis)
 2. **Design**
 3. **UI**
 4. **Audio**
