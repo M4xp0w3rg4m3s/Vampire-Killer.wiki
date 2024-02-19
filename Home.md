@@ -1,5 +1,5 @@
 # Zephyrus Games - Project 1: Vampire Killers
--*logo*
+### Logo
 
 # Team Members
 ### Max
@@ -13,10 +13,9 @@
 ### Team photo
 
 # Vampire Killers
--*logo*
--*description*
--*logo*
--*logo*
+### Game Title
+### Description
+### Screenshots
 
 # Index
 1.
