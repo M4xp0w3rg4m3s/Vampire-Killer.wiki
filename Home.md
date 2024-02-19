@@ -3,14 +3,12 @@
 
 # Team Members
 ### Max
--*Github*
-
--*responsibilities*
+* *Github*
+* *responsibilities*
 
 ### Guillem
--*Github*
-
--*responsibilities*
+* *Github*
+* *responsibilities*
 
 ### Team photo
 
