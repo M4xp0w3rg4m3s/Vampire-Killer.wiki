@@ -7,7 +7,7 @@
 * *responsibilities*
 
 ### Guillem
-* *Github*
+* [*Github*](https://github.com/GuillemDev)
 * *responsibilities*
 
 ## Team photo
