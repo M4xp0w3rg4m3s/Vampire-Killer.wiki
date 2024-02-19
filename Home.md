@@ -1,12 +1,16 @@
 # Zephyrus Games - Project 1: Vampire Killers
--*logo*
+-**logo**
 
 # Team Members
 ### *mex*
--**
-### *fokin guillem*
+-*Github*
+-*responsibilities*
 
--*team photo*
+### *fokin guillem*
+-*Github*
+-*responsibilities*
+
+###**Team photo**
 
 # Vampire Killers
 -*logo*
