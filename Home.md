@@ -14,12 +14,13 @@
 
 # Vampire Killers
 ### Game Title
-![Vampire Killers Title](https://static.wikia.nocookie.net/castlevania/images/7/78/Castlevania_-_Vampire_Killer_EUR.jpg/revision/latest?cb=20150611082559&path-prefix=es)
+![Vampire Killers Title]()
 ### Description
 ### Screenshots
 
 # Index
-1.
-2.
-3.
-4.
+1. **General Analysis**
+2. **Design**
+3. **UI**
+4. **Audio**
+5. **Art**
