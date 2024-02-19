@@ -2,8 +2,11 @@
 -*logo*
 
 # Team Members
-### -*mex*
-### -*fokin guillem*
+### *mex*
+-**
+### *fokin guillem*
+
+-*team photo*
 
 # Vampire Killers
 -*logo*
