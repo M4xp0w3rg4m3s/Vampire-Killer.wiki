@@ -3,7 +3,7 @@
 
 ## Members
 ### Max
-* *Github*
+* [*Github*](https://github.com/M4xp0w3rg4m3s)
 * *responsibilities*
 
 ### Guillem
