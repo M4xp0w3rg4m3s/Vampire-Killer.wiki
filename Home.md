@@ -20,7 +20,7 @@
 
 # Index
 1. [**General Analysis**](https://github.com/M4xp0w3rg4m3s/Vampire-Killers/wiki/General-Analysis)
-2. [**Design**]()
-3. [**UI**]()
-4. [**Audio**]()
-5. [**Art**]()
+2. [**Design**](https://github.com/M4xp0w3rg4m3s/Vampire-Killers/wiki/Design)
+3. [**UI**](https://github.com/M4xp0w3rg4m3s/Vampire-Killers/wiki/UI)
+4. [**Audio**](https://github.com/M4xp0w3rg4m3s/Vampire-Killers/wiki/Audio)
+5. [**Art**](https://github.com/M4xp0w3rg4m3s/Vampire-Killers/wiki/Art)
