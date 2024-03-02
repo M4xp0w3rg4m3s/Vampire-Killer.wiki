@@ -1,5 +1,7 @@
 # **Zephyrus Games - Project 1: Vampire Killers**
 ## Logo
+![](file:///C:/Users/maxpo/Downloads/Zephyrus/Z%20Logo%20big.png)
+![](file:///C:/Users/maxpo/Downloads/Zephyrus/Zephyrus%20Logo%20big.png)
 
 ## Members
 ### Max
