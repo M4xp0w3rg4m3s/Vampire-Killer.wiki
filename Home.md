@@ -2,6 +2,7 @@
 ## Logotype
 > _Logo_
 ![Z Logo big](https://github.com/M4xp0w3rg4m3s/Vampire-Killers/assets/156011390/05ccbb3a-853a-465d-a3d9-e12ae179ae64)
+
 > _Complete Name_
 ![Zephyrus Logo big](https://github.com/M4xp0w3rg4m3s/Vampire-Killers/assets/156011390/c0fe7bd2-5213-4396-a778-e575eab32b97)
 
