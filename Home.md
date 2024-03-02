@@ -7,7 +7,7 @@
 
 > _Complete Name_
 
-![Zephyrus Logo big](https://github.com/M4xp0w3rg4m3s/Vampire-Killers/assets/156011390/c0fe7bd2-5213-4396-a778-e575eab32b97)
+![Zephyrus Logo big 2](https://github.com/M4xp0w3rg4m3s/Vampire-Killers/assets/156011390/8a3ed2e5-8587-4777-9a1b-4b15acdc1856)
 
 ## Members
 ### Max
