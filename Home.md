@@ -17,6 +17,10 @@
 ## Game Title
 ![Vampire Killers Title](https://upload.wikimedia.org/wikipedia/fr/d/df/Vampire_Killer_Logo.gif)
 ## Description
+Vampire Killer, an action-platformer game produced by Konami which was originally released in 1986 for the MSX2 and later on in 2014 for Wii U and Microsoft Windows.
+
+In this game you play Simon Belmont, a descendant of a legendary clan of vampire killers, who will have to advance through seven stages full of monsters and objects inside Dracula's Castle. After clearing puzzles to unlock the path and defeating each stage’s boss you will battle against Dracula himself and finally put to an end his reign of terror.
+
 ## Screenshots
 ![image](https://github.com/M4xp0w3rg4m3s/Vampire-Killers/assets/156011390/16123f79-5e87-478a-8a93-05f8f705cbf6)
 ![image](https://github.com/M4xp0w3rg4m3s/Vampire-Killers/assets/156011390/2dd20913-eb90-4818-8c4e-f030ca2bbf79)
