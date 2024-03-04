@@ -36,7 +36,6 @@ In this game you play Simon Belmont, a descendant of a legendary clan of vampire
 ![image](https://github.com/M4xp0w3rg4m3s/Vampire-Killers/assets/156011390/19d98a92-640d-4b58-b436-9f5a06535f5c)
 ![image](https://github.com/M4xp0w3rg4m3s/Vampire-Killers/assets/156011390/5ddc56bb-6f33-4d76-b7e0-f13e3411cec0)
 ![image](https://github.com/M4xp0w3rg4m3s/Vampire-Killers/assets/156011390/83a653ee-7bc4-403b-b0b2-af7bbf30918c)
-![image](https://github.com/M4xp0w3rg4m3s/Vampire-Killers/assets/156011390/d688e600-ab96-433b-942d-0412533351cd)
 
 
 # **Index**
