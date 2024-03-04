@@ -1,5 +1,3 @@
-Audio page
-
 # **Page Content**
 **[Game Music](https://github.com/M4xp0w3rg4m3s/Vampire-Killers/wiki/Audio#game-music)**
 
