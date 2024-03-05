@@ -169,12 +169,17 @@
 
 
 ## Covers & Promotional Art
-### Japanese Cover
+### Japanese Cover, Back & Cartridge
 ![Japanese Cover](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/d9dca927-e6dd-43d7-9c60-7f31b32b127c)
-### European Cover
+![Japanese Back](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/ef6239b6-da15-4a0e-9ead-2bace5d33373)
+![Japanese Cartdrige](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/67f9dfe3-69fb-4c18-a47d-0ead1a2728d3)
+### European Cover & Back
 ![European Cover](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/663848ea-6e11-4793-849a-d32f8d65bc83)
+![European Back](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/1ee21454-7f32-4076-aa98-a15fa29f4f19)
 ### Promotional Art for MSX Magazine
 ![MSX Magazine Ad](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/a8fd3c7b-0493-43e4-9fdb-cd96c7926aa9)
+
+
 
 # **Sprites**
 The used sprites and spritesheets for the game are [here](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/tree/main/Art/Spritesheets).
