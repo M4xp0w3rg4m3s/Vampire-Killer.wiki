@@ -18,10 +18,6 @@
 
 ![Bat Boss](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/d5c10af0-f6af-481e-8772-3dc4bb64fecc)
 
-> Death
-
-![Death](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/e202f264-3a39-492f-beb5-97a5afd99765)
-
 > Medusa
 
 ![Medusa](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/9e36cc07-f566-4cae-b2ef-33888909da8b)
@@ -33,6 +29,10 @@
 > The Creature
 
 ![The Creature](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/a5b7f450-2889-4a40-8d2d-9d72f5776ce9)
+
+> Death
+
+![Death](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/e202f264-3a39-492f-beb5-97a5afd99765)
 
 ### Normal Enemies
 
