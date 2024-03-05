@@ -17,155 +17,118 @@
 > Bat Boss  
 ![Bat Boss](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/d5c10af0-f6af-481e-8772-3dc4bb64fecc)
 
-> Medusa
-
+> Medusa  
 ![Medusa](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/9e36cc07-f566-4cae-b2ef-33888909da8b)
 
-> Mummy
-
+> Mummy  
 ![Mummy](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/7696670f-f519-41b9-a6e5-f82de1ef807c)
 
-> The Creature
-
+> The Creature  
 ![The Creature](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/a5b7f450-2889-4a40-8d2d-9d72f5776ce9)
 
-> Death
-
+> Death  
 ![Death](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/e202f264-3a39-492f-beb5-97a5afd99765)
 
 ### Normal Enemies
 
-> Zombie
-
+> Zombie  
 ![Zombie](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/2d29f8ce-2d13-4510-9359-d8ec05ecb8a5)
 
-> Bat
-
+> Bat  
 ![Bat](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/c479cbaf-370e-467d-8597-3cacf4b0d17a)
 ![Bat 2](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/48d3318f-da94-480e-a030-2f3e182cf180)
 
-> Black Panther
-
+> Black Panther  
 ![Black Panther](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/e9f37425-bed3-45b3-8ad8-ba6c727b87ce)
 
-> Merman
-
+> Merman  
 ![Merman](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/577fff8c-d271-4143-9c4a-c33ac09cdc6d)
 
-> Knight
-
+> Knight  
 ![Knight](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/910207cd-4583-47b6-a17b-4f9a3603086f)
 
-> Medusa Head
-
+> Medusa Head  
 ![Medusa Head](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/0077a9f8-356d-4196-9c13-613deb38b640)
 
-> Slime
-
+> Slime  
 ![Slime](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/8d23e0e2-8d09-4641-af72-32f0a79518e6)
 
-> Ghost
-
+> Ghost  
 ![Ghost](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/0ce791a9-0dc6-436f-86eb-07f205723b3e)
 
-> Bone Pillar
-
+> Bone Pillar  
 ![Bone Pillar](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/dcd6a643-0a16-42c1-8ea4-f2e651831982)
 
-> Skelleton
-
+> Skelleton  
 ![Skeleton](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/b44ab951-7cff-4b75-92f2-b8a2cd94c3b2)
 
-> Hunchback
-
+> Hunchback  
 ![Hunchback](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/e4a04c8e-0fdc-4b61-bd59-a1f94477e5c3)
 
-> Raven
-
+> Raven  
 ![Raven](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/444f492a-f2f8-41f0-8739-b372b5eb64ce)
 
-> Eagle
-
+> Eagle  
 ![Eagle](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/f7a76ea7-4b0e-4759-a844-a59dade927f8)
 
-> Bone Dragon
-
+> Bone Dragon  
 ![White Dragon](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/052e0dc9-f5f2-4a9d-b938-b21176dc03cd)
 
-> Axe Armor
-
+> Axe Armor  
 ![Axe Armor](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/0abfe8b8-b632-498e-adbe-b23a97876bd5)
 
 ### Objects
 
-> Chest
-
+> Chest  
 ![Chest](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/b4695df0-e234-4fd7-a58f-2a3243c4d26d)
 
-> Yellow Key
-
+> Yellow Key  
 ![Key 1](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/9346ab39-790e-4b48-9350-9306fedd9e5b)
 
-> White Key
-
+> White Key  
 ![Key 2](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/1ff8e1b3-cfb2-4e72-8ba7-3e460ac37099)
 
-> Ring
-
+> Ring  
 ![Ring](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/aaaa2a61-9eb6-41ec-bca8-f2a7dcf2cecb)
 
-> Wings
-
+> Wings  
 ![Wings](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/0afcbbc7-e9a8-447c-ae6a-3692870045d7)
 
-> Money
-
+> Money  
 ![Money](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/7c4b721e-ef92-45f9-b1e7-2e1491a588cb)
 
-> Potion
-
+> Potion  
 ![Potion](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/32a60dc4-9a87-418d-a1a3-ecaa4ba09387)
 
-> White Bible
-
+> White Bible  
 ![Bible](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/2641fa6d-3657-47af-9775-7e1872c2ca36)
 
-> Black Bible
-
+> Black Bible  
 ![Bible 2](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/fd37cf54-01ea-4a9e-ae05-1ae3fc009b44)
 
-> Boots
-
+> Boots  
 ![Boots](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/c1ecb438-2b2d-4237-876d-2a53de1447d9)
 
-> Candle
-
+> Candle  
 ![Candle](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/381a129a-895c-4723-bcc4-57e1a6611267)
 
-> Castle Map
-
+> Castle Map  
 ![Castle Map](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/04cb5b6a-618b-42d7-890b-dbaa88be552c)
 
-> Holy Water
-
+> Holy Water  
 ![Holy Water](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/6eec7c96-1e9a-41d8-ab1e-39417f550f62)
 
-> Hourglass
-
+> Hourglass  
 ![Hourglass](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/8c494f2d-71bf-453d-ae1d-06680634aee0)
 
-> Wand
-
+> Wand  
 ![Wand](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/5349c10a-3f21-4e71-8792-a303a4b34141)
 
-> Shield 1
-
+> Shield 1  
 ![Shield](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/bc0fefef-f85b-4d98-8c05-b12a41b7df13)
 
-> Shield 2
-
+> Shield 2  
 ![Shield 2](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/0a069d7b-54e8-49c8-892b-5f154fbf8124)
-
 
 ## Covers & Promotional Art
 ### Japanese Cover, Back & Cartridge
