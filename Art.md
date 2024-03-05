@@ -36,6 +36,69 @@
 
 ### Normal Enemies
 
+> Zombie
+
+![Zombie](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/2d29f8ce-2d13-4510-9359-d8ec05ecb8a5)
+
+> Bat
+
+![Bat](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/c479cbaf-370e-467d-8597-3cacf4b0d17a)
+![Bat 2](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/48d3318f-da94-480e-a030-2f3e182cf180)
+
+> Black Panther
+
+![Black Panther](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/e9f37425-bed3-45b3-8ad8-ba6c727b87ce)
+
+> Merman
+
+![Merman](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/577fff8c-d271-4143-9c4a-c33ac09cdc6d)
+
+> Knight
+
+![Knight](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/910207cd-4583-47b6-a17b-4f9a3603086f)
+
+> Medusa Head
+
+![Medusa Head](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/0077a9f8-356d-4196-9c13-613deb38b640)
+
+> Slime
+
+![Slime](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/8d23e0e2-8d09-4641-af72-32f0a79518e6)
+
+> Ghost
+
+![Ghost](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/0ce791a9-0dc6-436f-86eb-07f205723b3e)
+
+> Bone Pillar
+
+![Bone Pillar](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/dcd6a643-0a16-42c1-8ea4-f2e651831982)
+
+> Skelleton
+
+![Skeleton](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/b44ab951-7cff-4b75-92f2-b8a2cd94c3b2)
+
+> Hunchback
+
+![Hunchback](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/e4a04c8e-0fdc-4b61-bd59-a1f94477e5c3)
+
+> Raven
+
+![Raven](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/444f492a-f2f8-41f0-8739-b372b5eb64ce)
+
+> Eagle
+
+![Eagle](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/f7a76ea7-4b0e-4759-a844-a59dade927f8)
+
+> Bone Dragon
+
+![White Dragon](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/052e0dc9-f5f2-4a9d-b938-b21176dc03cd)
+
+
+
+
+
+
+
 
 
 ## Covers & Promotional Art
