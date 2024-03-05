@@ -97,6 +97,77 @@
 
 ![Axe Armor](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/0abfe8b8-b632-498e-adbe-b23a97876bd5)
 
+### Objects
+
+> Chest
+
+![Chest](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/b4695df0-e234-4fd7-a58f-2a3243c4d26d)
+
+> Yellow Key
+
+![Key 1](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/9346ab39-790e-4b48-9350-9306fedd9e5b)
+
+> White Key
+
+![Key 2](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/1ff8e1b3-cfb2-4e72-8ba7-3e460ac37099)
+
+> Ring
+
+![Ring](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/aaaa2a61-9eb6-41ec-bca8-f2a7dcf2cecb)
+
+> Wings
+
+![Wings](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/0afcbbc7-e9a8-447c-ae6a-3692870045d7)
+
+> Money
+
+![Money](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/7c4b721e-ef92-45f9-b1e7-2e1491a588cb)
+
+> Potion
+
+![Potion](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/32a60dc4-9a87-418d-a1a3-ecaa4ba09387)
+
+> White Bible
+
+![Bible](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/2641fa6d-3657-47af-9775-7e1872c2ca36)
+
+> Black Bible
+
+![Bible 2](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/fd37cf54-01ea-4a9e-ae05-1ae3fc009b44)
+
+> Boots
+
+![Boots](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/c1ecb438-2b2d-4237-876d-2a53de1447d9)
+
+> Candle
+
+![Candle](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/381a129a-895c-4723-bcc4-57e1a6611267)
+
+> Castle Map
+
+![Castle Map](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/04cb5b6a-618b-42d7-890b-dbaa88be552c)
+
+> Holy Water
+
+![Holy Water](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/6eec7c96-1e9a-41d8-ab1e-39417f550f62)
+
+> Hourglass
+
+![Hourglass](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/8c494f2d-71bf-453d-ae1d-06680634aee0)
+
+> Wand
+
+![Wand](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/5349c10a-3f21-4e71-8792-a303a4b34141)
+
+> Shield 1
+
+![Shield](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/bc0fefef-f85b-4d98-8c05-b12a41b7df13)
+
+> Shield 2
+
+![Shield 2](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/0a069d7b-54e8-49c8-892b-5f154fbf8124)
+
+
 ## Covers & Promotional Art
 ### Japanese Cover
 ![Japanese Cover](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/d9dca927-e6dd-43d7-9c60-7f31b32b127c)
