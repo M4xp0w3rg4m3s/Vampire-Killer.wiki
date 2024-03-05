@@ -13,8 +13,7 @@
 ![Dracula](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/9c604d7e-d8e5-4b0f-a05f-12ca8e561024)
 ### The Old Crone - Trader / Merchant
 ![Trader](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/92070f36-805a-4568-823b-1ed95e42ccf2)
-### Enemies
-**Bosses**
+### Bosses
 > Bat Boss
 
 ![Bat Boss](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/d5c10af0-f6af-481e-8772-3dc4bb64fecc)
@@ -35,7 +34,7 @@
 
 ![The Creature](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/a5b7f450-2889-4a40-8d2d-9d72f5776ce9)
 
-**Normal Enemies**
+### Normal Enemies
 
 
 
