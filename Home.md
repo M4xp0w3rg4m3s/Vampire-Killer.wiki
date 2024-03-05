@@ -23,8 +23,7 @@
 # **Vampire Killer**
 ![](https://i0.wp.com/codigoespagueti.com/wp-content/uploads/2022/07/Castlevania-Que-es-el-Vampire-Killer.jpg)
 ## Game Title
-![image](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/8fa666e3-d5f1-459b-a99c-da9dff55615b)
-
+![Title - VK big](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/3bd139c6-0e7a-40d3-b2be-b5e8f217f997)
 ## Description
 Vampire Killer is an action-platformer game of the Castlevania series produced by [Konami](https://en.wikipedia.org/wiki/Konami) which was originally released in 1986 for the [MSX2](https://en.wikipedia.org/wiki/MSX) and later on in 2014 for [Wii U](https://en.wikipedia.org/wiki/Wii_U) and Microsoft [Windows](https://en.wikipedia.org/wiki/Microsoft_Windows).
 
