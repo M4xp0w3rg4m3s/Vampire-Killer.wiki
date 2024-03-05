@@ -93,13 +93,9 @@
 
 ![White Dragon](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/052e0dc9-f5f2-4a9d-b938-b21176dc03cd)
 
+> Axe Armor
 
-
-
-
-
-
-
+![Axe Armor](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/0abfe8b8-b632-498e-adbe-b23a97876bd5)
 
 ## Covers & Promotional Art
 ### Japanese Cover
