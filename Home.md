@@ -20,29 +20,29 @@
 
 ## Team photo
 
-# **Vampire Killers**
+# **Vampire Killer**
 ![](https://i0.wp.com/codigoespagueti.com/wp-content/uploads/2022/07/Castlevania-Que-es-el-Vampire-Killer.jpg)
 ## Game Title
-![Vampire Killers Title](https://upload.wikimedia.org/wikipedia/fr/d/df/Vampire_Killer_Logo.gif)
+![Vampire Killer Title](https://upload.wikimedia.org/wikipedia/fr/d/df/Vampire_Killer_Logo.gif)
 ## Description
 Vampire Killer is an action-platformer game of the Castlevania series produced by [Konami](https://en.wikipedia.org/wiki/Konami) which was originally released in 1986 for the [MSX2](https://en.wikipedia.org/wiki/MSX) and later on in 2014 for [Wii U](https://en.wikipedia.org/wiki/Wii_U) and Microsoft [Windows](https://en.wikipedia.org/wiki/Microsoft_Windows).
 
 In this game you play Simon Belmont, a descendant of a legendary clan of vampire killers and the current bearer of the holy whip "Vampire Killer", who will have to advance through seven stages full of monsters and objects inside Dracula's Castle in Transylvania. After clearing puzzles to unlock the path and defeating each stage’s boss he will have a fierce battle against Dracula himself to vanquish him and put to an end his reign of terror. 
 
 ## Screenshots
-![image](https://github.com/M4xp0w3rg4m3s/Vampire-Killers/assets/156011390/16123f79-5e87-478a-8a93-05f8f705cbf6)
-![image](https://github.com/M4xp0w3rg4m3s/Vampire-Killers/assets/156011390/2dd20913-eb90-4818-8c4e-f030ca2bbf79)
-![image](https://github.com/M4xp0w3rg4m3s/Vampire-Killers/assets/156011390/a4ac7d9e-b587-4d24-9912-a9e1352f7401)
-![image](https://github.com/M4xp0w3rg4m3s/Vampire-Killers/assets/156011390/19d98a92-640d-4b58-b436-9f5a06535f5c)
-![image](https://github.com/M4xp0w3rg4m3s/Vampire-Killers/assets/156011390/5ddc56bb-6f33-4d76-b7e0-f13e3411cec0)
-![image](https://github.com/M4xp0w3rg4m3s/Vampire-Killers/assets/156011390/83a653ee-7bc4-403b-b0b2-af7bbf30918c)
+![image](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/16123f79-5e87-478a-8a93-05f8f705cbf6)
+![image](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/2dd20913-eb90-4818-8c4e-f030ca2bbf79)
+![image](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/a4ac7d9e-b587-4d24-9912-a9e1352f7401)
+![image](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/19d98a92-640d-4b58-b436-9f5a06535f5c)
+![image](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/5ddc56bb-6f33-4d76-b7e0-f13e3411cec0)
+![image](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/83a653ee-7bc4-403b-b0b2-af7bbf30918c)
 
 
 # **Index**
-1. [**General Analysis**](https://github.com/M4xp0w3rg4m3s/Vampire-Killers/wiki/General-Analysis)
-2. [**Design**](https://github.com/M4xp0w3rg4m3s/Vampire-Killers/wiki/Design)
-3. [**UI**](https://github.com/M4xp0w3rg4m3s/Vampire-Killers/wiki/UI)
-4. [**Audio**](https://github.com/M4xp0w3rg4m3s/Vampire-Killers/wiki/Audio)
-5. [**Art**](https://github.com/M4xp0w3rg4m3s/Vampire-Killers/wiki/Art)
+1. [**General Analysis**](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/wiki/General-Analysis)
+2. [**Design**](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/wiki/Design)
+3. [**UI**](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/wiki/UI)
+4. [**Audio**](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/wiki/Audio)
+5. [**Art**](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/wiki/Art)
 ## Webpage
-https://m4xp0w3rg4m3s.github.io/Vampire-Killers/
+https://m4xp0w3rg4m3s.github.io/Vampire-Killer/
