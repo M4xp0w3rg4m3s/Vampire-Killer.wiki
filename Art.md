@@ -14,8 +14,8 @@
 ### The Old Crone - Trader / Merchant
 ![Trader](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/92070f36-805a-4568-823b-1ed95e42ccf2)
 ### Bosses
-> Bat Boss
-           ![Bat Boss](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/d5c10af0-f6af-481e-8772-3dc4bb64fecc)
+> Bat Boss  
+![Bat Boss](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/d5c10af0-f6af-481e-8772-3dc4bb64fecc)
 
 > Medusa
 
