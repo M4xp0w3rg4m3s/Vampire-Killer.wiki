@@ -3,11 +3,11 @@
 
 > _Logo_
 
-![Z Logo big](https://github.com/M4xp0w3rg4m3s/Vampire-Killers/assets/156011390/05ccbb3a-853a-465d-a3d9-e12ae179ae64)
+![Z Logo big](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/05ccbb3a-853a-465d-a3d9-e12ae179ae64)
 
 > _Complete Name_
 
-![Zephyrus Logo big 2](https://github.com/M4xp0w3rg4m3s/Vampire-Killers/assets/156011390/8a3ed2e5-8587-4777-9a1b-4b15acdc1856)
+![Zephyrus Logo big 2](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/8a3ed2e5-8587-4777-9a1b-4b15acdc1856)
 
 ## Members
 ### Max
