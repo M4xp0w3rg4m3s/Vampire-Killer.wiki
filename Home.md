@@ -1,4 +1,4 @@
-# **Zephyrus Games - Project 1: Vampire Killers**
+# **Zephyrus Games - Project 1: Vampire Killer**
 ## Logotype
 
 > _Logo_
