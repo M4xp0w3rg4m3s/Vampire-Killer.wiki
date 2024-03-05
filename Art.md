@@ -16,7 +16,6 @@
 ### Bosses
 > Bat Boss  
 ![Bat Boss](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/d5c10af0-f6af-481e-8772-3dc4bb64fecc)
-
 > Medusa  
 ![Medusa](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/9e36cc07-f566-4cae-b2ef-33888909da8b)
 
