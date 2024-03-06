@@ -2,19 +2,19 @@
 * ### **[Game Music](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/wiki/Audio#game-music)**
 > * **[Prologue](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/wiki/Audio#prologue)**
 > * **[Vampire Killer](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/wiki/Audio#vampire-killer)**
-> * **[Stalker](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/wiki/Audio#stalker-is-the-music-we-hear-at-the-very-beginning-of-the-2nd-stage-of-the-game)**
-> * **[Wicked Child](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/wiki/Audio/_edit#wicked-child)**
-> * **[Walking on the Edge](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/wiki/Audio/_edit#walking-on-the-edge)**
-> * **[Heart of Fire](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/wiki/Audio/_edit#heart-of-fire)**
-> * **[Out of Time](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/wiki/Audio/_edit#out-of-time)**
-> * **[Poison Mind](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/wiki/Audio/_edit#poison-mind)**
-> * **[Player Miss](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/wiki/Audio/_edit#player-miss)**
-> * **[Game Over](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/wiki/Audio/_edit#game-over)**
-> * **[Stage Clear](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/wiki/Audio/_edit#stage-clear)**
-> * **[Nothing to Lose](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/wiki/Audio/_edit#nothing-to-lose)**
-> * **[Black Knight](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/wiki/Audio/_edit#black-knight)**
-> * **[All Clear](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/wiki/Audio/_edit#all-clear)**
-> * **[Unused](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/wiki/Audio/_edit#unused)**
+> * **[Stalker](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/wiki/Audio#stalker)**
+> * **[Wicked Child](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/wiki/Audio#wicked-child)**
+> * **[Walking on the Edge](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/wiki/Audio#walking-on-the-edge)**
+> * **[Heart of Fire](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/wiki/Audio#heart-of-fire)**
+> * **[Out of Time](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/wiki/Audio#out-of-time)**
+> * **[Poison Mind](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/wiki/Audio#poison-mind)**
+> * **[Player Miss](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/wiki/Audio#player-miss)**
+> * **[Game Over](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/wiki/Audio#game-over)**
+> * **[Stage Clear](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/wiki/Audio#stage-clear)**
+> * **[Nothing to Lose](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/wiki/Audio#nothing-to-lose)**
+> * **[Black Knight](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/wiki/Audio#black-knight)**
+> * **[All Clear](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/wiki/Audio#all-clear)**
+> * **[Unused](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/wiki/Audio#unused)**
 
 * ### **[SFX](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/wiki/Audio#sfx)**
 
