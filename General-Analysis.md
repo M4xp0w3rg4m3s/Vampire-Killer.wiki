@@ -30,4 +30,4 @@ One connector for tape/data recorder. Transfer speed: 1200 or 2400 baud in MSX-B
 At least one expansion BUS or cartridge slot. 
 Two General Purpose ports, normal 9-pin D-connector, male. (Game controllers, graphic tablet, mice, paddle controllers are optional)
 One Printer interface
-For more detailed specifications please visit ![this](https://www.msx.org/wiki/MSX2)
+For more detailed specifications please visit [here](https://www.msx.org/wiki/MSX2)
