@@ -50,9 +50,14 @@ This is the music we hear at the very beginning of the 2nd stage of the game.
 ![](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Art/Audio%20Trigger%20Screenshots/08%20Poison%20Mind.png)
 ***
 ### [**Player miss**](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Audio/Music/09%20Player%20Miss.ogg) 
-This is the music we hear at the very beginning of the 2nd stage of the game. 
+This is the music we hear when we loose one life. 
 
 ![](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Art/Audio%20Trigger%20Screenshots/09%20Player%20Miss.png)
+***
+### [**Game Over**](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Audio/Music/10%20Game%20Over.ogg) 
+This is the music we hear when we waste all our lives, which indicates the end of the game. 
+
+![](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Art/Audio%20Trigger%20Screenshots/10%20Game%20Over.png)
 ***
 # **SFX**
 The SFX files from the game are [here](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/tree/main/Audio/SFX).
