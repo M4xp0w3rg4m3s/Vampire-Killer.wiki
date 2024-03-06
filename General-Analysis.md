@@ -16,7 +16,7 @@ With its release in Japan on October 30, 1986 it became the 81st best selling ga
 The game was originally being programmed for the MSX but they finally upgraded it for the MSX2 and it was sold as a cartridge. What was used as a controller was the keyboard from the computer, which used the arrow keys for the movement and jump as well as the space-bar for attacking. 
 The MSX was a standardized home computer architecture, announced by Microsoft and ASCII Corporation in 1983. It was initially conceived by Microsoft as a product for the Eastern sector, and jointly marketed by Kazuhiko Nishi, then vice-president at Microsoft and director at ASCII Corporation. Microsoft and Nishi conceived the project as an attempt to create unified standards among various home computing system manufacturers of the period. Sony was the primary manufacturer of MSX systems at the time of release, and throughout most of the product's lifespan, producing more units than any other manufacturer.
 
-The main specifications of the second version MSX2, which was the one where Vampire Killer came out, are the following:
+The main specifications of the second version of MSX, MSX2, which was the one where Vampire Killer came out, are the following:
 * CPU Zilog Z80A compatible at 3.579 MHz (8-bit)
 * 32kB BASIC/BIOS ROM and 16kB Sub-ROM
 * RAM: Minimum of 64kB
