@@ -1,6 +1,6 @@
 # **Page Content**
-* **[Game Music](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/wiki/Audio#game-music)**
-> * [Prologue](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/wiki/Audio#prologue--sounds-during-the-initialisation-of-the-game)
+* ### **[Game Music](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/wiki/Audio#game-music)**
+> * **[Prologue](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/wiki/Audio#prologue--sounds-during-the-initialisation-of-the-game)**
 
 
 **[SFX](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/wiki/Audio#sfx)**
