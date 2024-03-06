@@ -26,8 +26,8 @@
 Sounds during the initialisation of the game. 
 
 ![](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Art/Audio%20Trigger%20Screenshots/01Prologue.png)
+* Go [up](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/wiki/Audio#page-content).
 ***
-
 ### [**Vampire Killer**](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Audio/Music/02%20Vampire%20Killer.ogg) 
 This is the main music of the game, we hear it at the very beginning of the game itself. 
 
