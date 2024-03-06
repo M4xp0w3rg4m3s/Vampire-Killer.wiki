@@ -16,6 +16,8 @@ With its release in Japan on October 30, 1986 it became the 81st best selling ga
 # **Technical profile**
 
 The game was originally being programmed for the MSX but they finally upgraded it for the MSX2 and it was sold as a cartridge. What was used as a controller was the keyboard from the computer, which used the arrow keys for the movement and jump as well as the space-bar for attacking. 
+![Keyboard](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/05aa7c9c-e124-46bc-985a-c6b3996206d2))
+
 
 The MSX was a home computer, born from a colaboration between Microsoft and ASCII Corporation in 1983. It was firstly thought for the Eastern sector, and marketed by Kazuhiko Nishi (vice-president at Microsoft and director at ASCII Corporation). The project was an attempt to create standards among various home computing system manufacturers. Sony was the main manufacturer of MSX systems, which made the console really big in Japan.
 
