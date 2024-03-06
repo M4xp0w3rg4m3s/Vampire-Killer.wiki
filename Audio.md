@@ -34,7 +34,7 @@ This is the music we hear at the very beginning of the 2nd stage of the game.
 
 ![](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Art/Audio%20Trigger%20Screenshots/05%20Walking%20on%20the%20Edge.png)
 ***
-### [**Heart of fire**](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Audio/Music/06%20Heart%20of%20Fire.ogg) 
+### [**Heart of Fire**](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Audio/Music/06%20Heart%20of%20Fire.ogg) 
 This is the music we hear at the very beginning of the 2nd stage of the game. 
 
 ![](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Art/Audio%20Trigger%20Screenshots/06%20Heart%20of%20Fire.png)
@@ -44,13 +44,13 @@ This is the music we hear at the very beginning of the 2nd stage of the game.
 
 ![](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Art/Audio%20Trigger%20Screenshots/07%20Out%20of%20Time.png)
 ***
-### [**Poison mind**](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Audio/Music/08%20Poison%20Mind.ogg) 
+### [**Poison Mind**](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Audio/Music/08%20Poison%20Mind.ogg) 
 This is the music we hear at the very beginning of the 2nd stage of the game. 
 
 ![](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Art/Audio%20Trigger%20Screenshots/08%20Poison%20Mind.png)
 ***
-### [**Player miss**](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Audio/Music/09%20Player%20Miss.ogg) 
-This is the music we hear when we loose one life. 
+### [**Player Miss**](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Audio/Music/09%20Player%20Miss.ogg) 
+This is the music we hear when we lose one life. 
 
 ![](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Art/Audio%20Trigger%20Screenshots/09%20Player%20Miss.png)
 ***
@@ -59,5 +59,33 @@ This is the music we hear when we waste all our lives, which indicates the end o
 
 ![](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Art/Audio%20Trigger%20Screenshots/10%20Game%20Over.png)
 ***
+### [**Stage Clear**](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Audio/Music/11%20Stage%20Clear.ogg) 
+This is the music we hear when we clear a stage. 
+
+![](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Art/Audio%20Trigger%20Screenshots/11%20Stage%20Clear.png)
+***
+### [**Nothing to lose**](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Audio/Music/12%20Nothing%20to%20Lose.ogg) 
+This is the music we hear when we start the final boss battle.
+
+![](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Art/Audio%20Trigger%20Screenshots/12%20Nothing%20to%20lose.png)
+***
+### [**Black Knight**](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Audio/Music/13%20Black%20Knight.ogg) 
+This is the music we hear when we start the last part of the final boss battle.
+
+![](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Art/Audio%20Trigger%20Screenshots/13%20Black%20Knight.png)
+***
+### [**All Clear**](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Audio/Music/14%20All%20Clear.ogg) 
+This is the music we hear when we clear all stages.
+
+![](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Art/Audio%20Trigger%20Screenshots/14%20All%20Clear.png)
+***
+### [**Unused**](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Audio/Music/15%20Unused.ogg) 
+This is the music we hear at the authors credits.
+
+![](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Art/Audio%20Trigger%20Screenshots/15%20Unused.png)
+***
+
+
+
 # **SFX**
 The SFX files from the game are [here](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/tree/main/Audio/SFX).
