@@ -11,5 +11,23 @@ This game, alongside with its similar versions, reached enough popularity to est
 
 With its release in Japan on October 30, 1986 it became the 81st best selling game of the year there having sold about 10,000 copies grossing around a total of 200,000$ in that year.
 
-
 # **Technical profile**
+
+The game was originally being programmed for the MSX but they finally upgraded it for the MSX2 and it was sold as a cartridge. What was used as a controller was the keyboard from the computer, which used the arrow keys for the movement and jump as well as the space-bar for attacking. 
+The MSX was a standardized home computer architecture, announced by Microsoft and ASCII Corporation in 1983. It was initially conceived by Microsoft as a product for the Eastern sector, and jointly marketed by Kazuhiko Nishi, then vice-president at Microsoft and director at ASCII Corporation. Microsoft and Nishi conceived the project as an attempt to create unified standards among various home computing system manufacturers of the period. Sony was the primary manufacturer of MSX systems at the time of release, and throughout most of the product's lifespan, producing more units than any other manufacturer.
+
+The main specifications of the second version MSX2, which was the one where Vampire Killer came out, are the following:
+Obligatory:
+CPU Zilog Z80A compatible at 3.579 MHz (8-bit)
+32kB BASIC/BIOS ROM and 16kB Sub-ROM
+RAM: Minimum of 64kB
+Video Display Processor: Yamaha V9938
+Video RAM at least 64kB 
+At least 70 keys, QWERTY with JIS or 50 Onjun key layout for Japanese keyboards.
+General Instrument AY-3-8910 Programmable Sound Generator. 8 octaves and 3 sound channels.
+RTC compatible with RP5C01
+One connector for tape/data recorder. Transfer speed: 1200 or 2400 baud in MSX-BASIC (FSK format). 
+At least one expansion BUS or cartridge slot. 
+Two General Purpose ports, normal 9-pin D-connector, male. (Game controllers, graphic tablet, mice, paddle controllers are optional)
+One Printer interface
+For more detailed specifications please visit ![this](https://www.msx.org/wiki/MSX2)
