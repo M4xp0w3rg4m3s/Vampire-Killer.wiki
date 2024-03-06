@@ -34,6 +34,10 @@ This is the music we hear at the very beginning of the 2nd stage of the game.
 
 ![](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Art/Audio%20Trigger%20Screenshots/05%20Walking%20on%20the%20Edge.png)
 ***
+### [Heart of fire](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Audio/Music/06%20Heart%20of%20Fire.ogg) 
+This is the music we hear at the very beginning of the 2nd stage of the game. 
 
+![](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Art/Audio%20Trigger%20Screenshots/06%20Heart%20of%20Fire.png)
+***
 # **SFX**
 The SFX files from the game are [here](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/tree/main/Audio/SFX).
