@@ -9,37 +9,37 @@
 **The music files from the game are [here](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/tree/main/Audio/Music).**
 
 ***
-### [Prologue](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Audio/Music/01%20Prologue.ogg)  
+### [**Prologue**](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Audio/Music/01%20Prologue.ogg)  
 Sounds during the initialisation of the game. 
 
 ![](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Art/Audio%20Trigger%20Screenshots/01Prologue.png)
 ***
-### [Vampire Killer](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Audio/Music/02%20Vampire%20Killer.ogg) 
+### [**Vampire Killer**](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Audio/Music/02%20Vampire%20Killer.ogg) 
 This is the main music of the game, we hear it at the very beginning of the game itself. 
 
 ![](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Art/Audio%20Trigger%20Screenshots/02%20Vampire%20Killer.png)
 ***
-### [Stalker](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Audio/Music/03%20Stalker.ogg) 
+### [**Stalker**](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Audio/Music/03%20Stalker.ogg) 
 This is the music we hear at the very beginning of the 2nd stage of the game. 
 
 ![](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Art/Audio%20Trigger%20Screenshots/03%20Stalker.png)
 ***
-### [Wicked Child](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Audio/Music/04%20Wicked%20Child.ogg) 
+### [**Wicked Child**](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Audio/Music/04%20Wicked%20Child.ogg) 
 This is the music we hear at the very beginning of the 2nd stage of the game. 
 
 ![](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Art/Audio%20Trigger%20Screenshots/04%20Wicked%20Child.png)
 ***
-### [Walking on the edge](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Audio/Music/05%20Walking%20on%20the%20Edge.ogg) 
+### [**Walking on the edge**](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Audio/Music/05%20Walking%20on%20the%20Edge.ogg) 
 This is the music we hear at the very beginning of the 2nd stage of the game. 
 
 ![](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Art/Audio%20Trigger%20Screenshots/05%20Walking%20on%20the%20Edge.png)
 ***
-### [Heart of fire](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Audio/Music/06%20Heart%20of%20Fire.ogg) 
+### [**Heart of fire**](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Audio/Music/06%20Heart%20of%20Fire.ogg) 
 This is the music we hear at the very beginning of the 2nd stage of the game. 
 
 ![](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Art/Audio%20Trigger%20Screenshots/06%20Heart%20of%20Fire.png)
 ***
-### [Out of time](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Audio/Music/07%20Out%20of%20Time.ogg) 
+### [**Out of time**](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Audio/Music/07%20Out%20of%20Time.ogg) 
 This is the music we hear at the very beginning of the 2nd stage of the game. 
 
 ![](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Art/Audio%20Trigger%20Screenshots/07%20Out%20of%20Time.png)
