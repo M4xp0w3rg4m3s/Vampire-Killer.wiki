@@ -1,7 +1,7 @@
 # **Page Content**
 * ### **[Game Music](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/wiki/Audio#game-music)**
-> * **[Prologue](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/wiki/Audio#prologue--sounds-during-the-initialisation-of-the-game)**
-> * **[Vampire Killer](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/wiki/Audio#vampire-killer-is-the-main-music-of-the-game-we-hear-it-at-the-very-beginning-of-the-game-itself)**
+> * **[Prologue](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/wiki/Audio#prologue)**
+> * **[Vampire Killer](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/wiki/Audio#vampire-killer)**
 > * **[Stalker](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/wiki/Audio#stalker-is-the-music-we-hear-at-the-very-beginning-of-the-2nd-stage-of-the-game)**
 > * **[Wicked Child](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/wiki/Audio/_edit#wicked-child)**
 > * **[Walking on the Edge](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/wiki/Audio/_edit#walking-on-the-edge)**
