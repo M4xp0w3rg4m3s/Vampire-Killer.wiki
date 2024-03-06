@@ -28,5 +28,6 @@ The main specifications of the second version MSX2, which was the one where Vamp
 * One connector for tape/data recorder. Transfer speed: 1200 or 2400 baud in MSX-BASIC (FSK format). 
 * At least one expansion BUS or cartridge slot. 
 * Two General Purpose ports, normal 9-pin D-connector, male. (Game controllers, graphic tablet, mice, paddle controllers are optional)
-* One Printer interface  
+* One Printer interface
+
 For more detailed specifications please visit [here](https://www.msx.org/wiki/MSX2)
