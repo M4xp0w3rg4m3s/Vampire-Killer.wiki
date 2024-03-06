@@ -11,7 +11,7 @@
 
 ![](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Art/Audio%20Trigger%20Screenshots/01Prologue.png)
 ***
-### [Vampire Killer](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Audio/Music/02%20Vampire%20Killer.ogg) is the main music of the game, we hear it for first time at the beginning of the game itself. 
+### [Vampire Killer](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Audio/Music/02%20Vampire%20Killer.ogg) is the main music of the game, we hear it at the very beginning of the game itself. 
 
 ![](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Art/Audio%20Trigger%20Screenshots/02%20Vampire%20Killer.png)
 ***
