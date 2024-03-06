@@ -12,11 +12,13 @@
 ## Members
 ### Max
 * [*Github - Max*](https://github.com/M4xp0w3rg4m3s)
-* *responsibilities*
+* Programmer
+* Designer
 
 ### Guillem
 * [*Github - Guillem*](https://github.com/GuillemDev)
-* *responsibilities*
+* Programmer
+* Designer
 
 ## Team photo
 
