@@ -45,7 +45,7 @@ This is the music we hear at the very beginning of the 2nd stage of the game.
 ![](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Art/Audio%20Trigger%20Screenshots/07%20Out%20of%20Time.png)
 ***
 ### [**Poison Mind**](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Audio/Music/08%20Poison%20Mind.ogg) 
-This is the music we hear at the very beginning of the 2nd stage of the game. 
+This is the music we hear at the small bosses fights. 
 
 ![](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Art/Audio%20Trigger%20Screenshots/08%20Poison%20Mind.png)
 ***
