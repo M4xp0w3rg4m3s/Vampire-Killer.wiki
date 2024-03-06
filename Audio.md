@@ -2,7 +2,7 @@
 * ### **[Game Music](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/wiki/Audio#game-music)**
 > * **[Prologue](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/wiki/Audio#prologue--sounds-during-the-initialisation-of-the-game)**
 > * **[Vampire Killer](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/wiki/Audio#vampire-killer-is-the-main-music-of-the-game-we-hear-it-at-the-very-beginning-of-the-game-itself)**
-> * **[Stalker](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/wiki/Audio#prologue--sounds-during-the-initialisation-of-the-game)**
+> * **[Stalker](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/wiki/Audio#stalker-is-the-music-we-hear-at-the-very-beginning-of-the-2nd-stage-of-the-game)**
 * ### **[SFX](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/wiki/Audio#sfx)**
 
 # **Game Music**
