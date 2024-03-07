@@ -5,7 +5,7 @@
 
 # **General**
 
-Vampire Killer, originally Akumajō Dracula in Japanese (which directly translated means Devil's Castle Dracula), is an action and platforming game from the Castlevania series. This game was the second to come out from this series given the fact it was released the month after a game with the same Japanese title in the [Famicom Disk System (FDS)](https://en.wikipedia.org/wiki/Famicom_Disk_System). It was released on the [MSX2](https://es.wikipedia.org/wiki/MSX) home computer as an alternative version that was specially focused on puzzles and exploration rather than straightforward action. 
+Vampire Killer, originally Akumajō Dracula in Japanese (which directly translated means Devil's Castle Dracula), is an action and platforming game from the Castlevania series. This game was the second to come out from this series given the fact it was released the month after a game with the same Japanese title in the [Famicom Disk System (FDS)](https://en.wikipedia.org/wiki/Famicom_Disk_System). It was released on the [MSX2](https://en.wikipedia.org/wiki/MSX#Evolution) home computer as an alternative version that was specially focused on puzzles and exploration rather than straightforward action. 
 
 This game, alongside with its versions, reached enough popularity to establish a whole different genre inside 2D platformers together with Metroid (1986) that added more layers and depth by featuring single large, interconnected maps usually divided in sections. These areas may be locked and usually require certain items such as keys to unlock. There is the possibility that the final room of these maps also includes bosses. Nowadays there are lots of games that share these characteristics and are classified as Metroidvanias.
 
