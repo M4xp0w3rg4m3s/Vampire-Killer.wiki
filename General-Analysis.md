@@ -9,6 +9,12 @@
 
 Vampire Killer, originally Akumajō Dracula in Japanese (which directly translated means Devil's Castle Dracula), is an action and platforming game from the Castlevania series. This game was the second to come out from this series given the fact it was released the month after a game with the same Japanese title in the [Famicom Disk System (FDS)](https://en.wikipedia.org/wiki/Famicom_Disk_System). It was released on the [MSX2](https://en.wikipedia.org/wiki/MSX#Evolution) home computer as an alternative version that was specially focused on puzzles and exploration rather than straightforward action. 
 
+> Castlevania  
+> ![CS Screenshot](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/db404c2e-8a09-4c16-a0c5-34f588933906)
+
+> Vampire Killer  
+> ![VK Screenshot](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/db2948f3-5aef-4dd1-889c-1120d2d87c60)
+
 This game, alongside with its versions, reached enough popularity to establish a whole different genre inside 2D platformers together with [Metroid (1986)](https://en.wikipedia.org/wiki/Metroid_(video_game)) that added more layers and depth by featuring single large, interconnected maps usually divided in sections. These areas may be locked and usually require certain items such as keys to unlock. There is the possibility that the final room of these maps also includes bosses. Nowadays there are lots of games that share these characteristics and are classified as [Metroidvanias](https://en.wikipedia.org/wiki/Metroidvania).
 
 With its release in Japan on October 30, 1986 it became the [81st](https://vgsales.fandom.com/wiki/1986) best selling game of the year there having sold about 10,000 copies grossing around a total of 200,000$ in that year.
