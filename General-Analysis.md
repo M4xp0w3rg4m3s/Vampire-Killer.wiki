@@ -3,6 +3,8 @@
 
 * **[Technical profile](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/wiki/General-Analysis#Technical-profile)**
 
+* **[Technical profile](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/wiki/General-Analysis#History-of-the-Videogame)**
+
 # **General**
 
 Vampire Killer, originally Akumajō Dracula in Japanese (which directly translated means Devil's Castle Dracula), is an action and platforming game from the Castlevania series. This game was the second to come out from this series given the fact it was released the month after a game with the same Japanese title in the [Famicom Disk System (FDS)](https://en.wikipedia.org/wiki/Famicom_Disk_System). It was released on the [MSX2](https://en.wikipedia.org/wiki/MSX#Evolution) home computer as an alternative version that was specially focused on puzzles and exploration rather than straightforward action. 
