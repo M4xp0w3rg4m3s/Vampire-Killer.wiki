@@ -77,6 +77,6 @@ Besides, it was the first one to be released outside of Japan, specifically in E
 > Castlevania  
 > ![CS post](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/5816282b-6cdc-4300-84e2-6f3a56892968)
 
-Much later in July 22, 2014, an emulator video game service for Windows launched by Bothtec made playing retro computer games possible. This ["Project EGG"](https://en.wikipedia.org/wiki/List_of_Project_EGG_games#MSX2) included MSX2 games, and with that, Vampire Killer. The game was lastly published on [Wii U's](https://en.wikipedia.org/wiki/Wii_U) [Virtual console](https://en.wikipedia.org/wiki/List_of_Virtual_Console_games_for_Wii_U_(Japan)#MSX) for Japan only December 17, 2014, as an emulation too.
+Much later in July 22, 2014, an emulator video game service for Windows launched by Bothtec made playing retro computer games possible. This ["Project EGG"](https://en.wikipedia.org/wiki/List_of_Project_EGG_games#MSX2) included MSX2 games, and with that, Vampire Killer. The game was lastly published on [Wii U's](https://en.wikipedia.org/wiki/Wii_U) [Virtual console](https://en.wikipedia.org/wiki/List_of_Virtual_Console_games_for_Wii_U_(Japan)#MSX) for Japan only in December 17, 2014, as an emulation too.
 
 * Go [up](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/wiki/general-Analysis#page-content).
