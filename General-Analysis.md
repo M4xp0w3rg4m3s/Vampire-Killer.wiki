@@ -3,7 +3,7 @@
 
 * **[Technical profile](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/wiki/General-Analysis#Technical-profile)**
 
-* **[Technical profile](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/wiki/General-Analysis#History-of-the-Videogame)**
+* **[History of the Videogame](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/wiki/General-Analysis#History-of-the-Videogame)**
 
 # **General**
 
