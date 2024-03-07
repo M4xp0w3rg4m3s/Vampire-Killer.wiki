@@ -140,13 +140,11 @@
 ## Covers & Promotional Art
 ### Japanese Cover & Back
 <img src="https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/d9dca927-e6dd-43d7-9c60-7f31b32b127c" width="500" height="699.5">
-
 <img src="https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/ef6239b6-da15-4a0e-9ead-2bace5d33373" width="500" height="699.5">
 
 ### European Cover & Back
 
 <img src="https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/663848ea-6e11-4793-849a-d32f8d65bc83" width="500" height="699.5">
-
 <img src="https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/1ee21454-7f32-4076-aa98-a15fa29f4f19" width="500" height="699.5">
 
 ### Promotional Art for MSX Magazine
