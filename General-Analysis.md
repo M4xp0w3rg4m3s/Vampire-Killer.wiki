@@ -44,8 +44,7 @@ For more detailed specifications please visit [here](https://www.msx.org/wiki/MS
 
 Konami started the development of the game for the MSX2 system in 1985, by the hands of Nagata Akihiko. Inside Konami, another group entered a parallel development after seeing the potential the game had but taking advantage of the prefered scroll system the FDS/NES had over to that one of MSX2. This group created Castlevania for Nintendo's iconic 8-bit console, which was a simplified version that was aimed at a younger audience.
 
-![image](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/f40628b6-da1d-43ce-80e9-45d31ad5c1e7)
-
+![image](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/d85666cf-1a75-4938-9716-06c48c862dd9)
 
 Castlevania's release (only in Japan) benefited from the simpler and cheaper proccess it took to duplicate disks for the NES rather than the complicated system for the single-megabyte cartridges for MSX2 and started its marketing shortly before Vampire Killer.
 
