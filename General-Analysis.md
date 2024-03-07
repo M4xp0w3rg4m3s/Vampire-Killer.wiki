@@ -7,15 +7,15 @@
 
 Vampire Killer, originally Akumajō Dracula in Japanese (which directly translated means Devil's Castle Dracula), is an action and platforming game from the Castlevania series. This game was the second to come out from this series given the fact it was released the month after a game with the same Japanese title in the Famicom Disk System (FDS). It was released on the MSX2 home computer as an alternative version that was specially focused on puzzles and exploration rather than straightforward action. 
 
-Besides, it was the first one to be released outside of Japan, specifically in Europe, leading players to think it was the first from even though it was not given the saga’s branding, which commenced in 1987 with the Nintendo Entertainment System (NES) version that was also localized in North America.
+Besides, it was the first one to be released outside of Japan, specifically in Europe, but it was not given the saga’s branding, which commenced in 1987 with the Nintendo Entertainment System (NES) version that was also localized in North America.
 
-This game, alongside with its similar versions, reached enough popularity to establish a whole different genre inside 2D platformers together with Metroid (1986) that added more layers and depth by featuring single large, interconnected maps usually divided in sections. These areas may be locked and usually require certain items such as keys to unlock. There is the possibility that the final room of these maps also includes bosses. Nowadays there are lots of games that share these characteristics and are classified as Metroidvanias.
+This game, alongside with its versions, reached enough popularity to establish a whole different genre inside 2D platformers together with Metroid (1986) that added more layers and depth by featuring single large, interconnected maps usually divided in sections. These areas may be locked and usually require certain items such as keys to unlock. There is the possibility that the final room of these maps also includes bosses. Nowadays there are lots of games that share these characteristics and are classified as Metroidvanias.
 
 With its release in Japan on October 30, 1986 it became the 81st best selling game of the year there having sold about 10,000 copies grossing around a total of 200,000$ in that year.
 
 # **Technical profile**
 
-The game was originally being programmed for the MSX but they finally upgraded it for the MSX2 and it was sold as a cartridge. What was used as a controller was the keyboard from the computer, which used the arrow keys for the movement and jump as well as the space-bar for attacking.
+The game began its production in 1985 for the MSX it was sold as a cartridge. What was used as a controller was the keyboard from the computer, which used the arrow keys for the movement and jump as well as the space-bar for attacking.
 
 ![Keyboard](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/05aa7c9c-e124-46bc-985a-c6b3996206d2)
 
@@ -38,3 +38,16 @@ The main specifications of the second version of MSX, MSX2, which was the one wh
 * One Printer interface
 
 For more detailed specifications please visit [here](https://www.msx.org/wiki/MSX2)
+
+# **History of the Videogame**
+
+
+Konami started the development of the game for the MSX2 system in 1985, by the hands of Nagata Akihiko. Inside Konami, another group entered a parallel development after seeing the potential the game had but taking advantage of the prefered scroll system the FDS/NES had over to that one of MSX2. This group created Castlevania for Nintendo's iconic 8-bit console, which was a simplified version that was aimed at a younger audience.
+
+![image](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/f40628b6-da1d-43ce-80e9-45d31ad5c1e7)
+
+
+Castlevania's release (only in Japan) benefited from the simpler and cheaper proccess it took to duplicate disks for the NES rather than the complicated system for the single-megabyte cartridges for MSX2 and started its marketing shortly before Vampire Killer.
+
+![Japanese Cartdrige](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/69b13816-dc9a-41bf-bcaf-d452376f3fb6)
+
