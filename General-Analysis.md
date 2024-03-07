@@ -13,6 +13,8 @@ This game, alongside with its versions, reached enough popularity to establish a
 
 With its release in Japan on October 30, 1986 it became the [81st](https://vgsales.fandom.com/wiki/1986) best selling game of the year there having sold about 10,000 copies grossing around a total of 200,000$ in that year.
 
+* Go [up](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/wiki/general-Analysis#page-content).
+
 # **Technical profile**
 
 The game began its production in 1985 for the MSX and it was sold as a cartridge. The controller was the keyboard from the computer, which used the arrow keys for right and left movement, crouching and jumping as well as the space-bar for attacking.
@@ -38,6 +40,8 @@ The main specifications of the second version of MSX, MSX2, which was the one wh
 * One Printer interface
 
 For more detailed specifications please visit [here](https://www.msx.org/wiki/MSX2)
+
+* Go [up](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/wiki/general-Analysis#page-content).
 
 # **History of the Videogame**
 
@@ -67,4 +71,4 @@ Besides, it was the first one to be released outside of Japan, specifically in E
 > Castlevania  
 > ![CS post](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/5816282b-6cdc-4300-84e2-6f3a56892968)
 
-
+* Go [up](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/wiki/general-Analysis#page-content).
