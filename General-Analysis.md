@@ -7,8 +7,6 @@
 
 Vampire Killer, originally Akumajō Dracula in Japanese (which directly translated means Devil's Castle Dracula), is an action and platforming game from the Castlevania series. This game was the second to come out from this series given the fact it was released the month after a game with the same Japanese title in the Famicom Disk System (FDS). It was released on the MSX2 home computer as an alternative version that was specially focused on puzzles and exploration rather than straightforward action. 
 
-Besides, it was the first one to be released outside of Japan, specifically in Europe, but it was not given the saga’s branding, which commenced in 1987 with the Nintendo Entertainment System (NES) version that was also localized in North America.
-
 This game, alongside with its versions, reached enough popularity to establish a whole different genre inside 2D platformers together with Metroid (1986) that added more layers and depth by featuring single large, interconnected maps usually divided in sections. These areas may be locked and usually require certain items such as keys to unlock. There is the possibility that the final room of these maps also includes bosses. Nowadays there are lots of games that share these characteristics and are classified as Metroidvanias.
 
 With its release in Japan on October 30, 1986 it became the 81st best selling game of the year there having sold about 10,000 copies grossing around a total of 200,000$ in that year.
@@ -46,9 +44,11 @@ Konami started the development of the game for the MSX2 system in 1985, by the h
 
 ![NES](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/d85666cf-1a75-4938-9716-06c48c862dd9)
 ![MSX2](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/85665c6d-130a-439d-b3d1-9e9856ce5fb9)
+![image](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/d061b0ba-3d8a-49ae-bf63-3910e5f4e91f)
 
 
 Castlevania's release (only in Japan) benefited from the simpler and cheaper proccess it took to duplicate disks for the NES rather than the complicated system for the single-megabyte cartridges for MSX2 and started its marketing shortly before Vampire Killer.
 
 ![Japanese Cartdrige](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/69b13816-dc9a-41bf-bcaf-d452376f3fb6)
 
+Besides, it was the first one to be released outside of Japan, specifically in Europe, but it was not given the saga’s branding, which commenced in 1987 with the Nintendo Entertainment System (NES) version that was also localized in North America.
