@@ -51,7 +51,7 @@ Castlevania's release (only in Japan) benefited from the simpler and cheaper pro
 > ![VK Cartdrige](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/69b13816-dc9a-41bf-bcaf-d452376f3fb6)
 
 > Castlevania  
-> <img src="https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/a25eb0a8-3423-4f49-9c7b-733754882a18" width="150" height="150">
+> <img src="https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/a25eb0a8-3423-4f49-9c7b-733754882a18" width="300" height="300">
 
 Besides, it was the first one to be released outside of Japan, specifically in Europe, but it was not given the saga’s branding, which commenced in 1987 with the Nintendo Entertainment System (NES) version that was also localized in North America.
 
