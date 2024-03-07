@@ -6,6 +6,18 @@
 * **[Level Art](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/wiki/Art#level-art)**
 
 # **Mood Analysis**
+
+<html>
+<body>
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-74b41ad0-7fff-3b22-c2f5-290d2fc40de4"><div dir="ltr" style="margin-left:0pt;" align="left">
+  |   |  
+-- | -- | --
+
+
+</div></b><!--EndFragment-->
+</body>
+</html>
+
 ## Art/Concept Art
 ### Simon Belmont - Main Playable Character
 ![Simon](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/d8140ff3-c275-45cb-9baf-9d4cd1f370d8)
