@@ -13,6 +13,9 @@
 ![Dracula](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/9c604d7e-d8e5-4b0f-a05f-12ca8e561024)
 ### The Old Crone - Trader / Merchant
 ![Trader](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/92070f36-805a-4568-823b-1ed95e42ccf2)
+
+* Go [up](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/wiki/Art#page-content).
+
 ### Bosses
 > Bat Boss  
 ![Bat Boss](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/d5c10af0-f6af-481e-8772-3dc4bb64fecc)
@@ -77,6 +80,8 @@
 > Axe Armor  
 ![Axe Armor](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/0abfe8b8-b632-498e-adbe-b23a97876bd5)
 
+* Go [up](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/wiki/Art#page-content).
+
 ### Objects
 
 > Chest  
@@ -130,6 +135,8 @@
 > Shield 2  
 ![Shield 2](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/0a069d7b-54e8-49c8-892b-5f154fbf8124)
 
+* Go [up](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/wiki/Art#page-content).
+
 ## Covers & Promotional Art
 ### Japanese Cover, Back & Cartridge
 ![Japanese Cover](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/d9dca927-e6dd-43d7-9c60-7f31b32b127c)
@@ -141,9 +148,11 @@
 ### Promotional Art for MSX Magazine
 ![MSX Magazine Ad](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/a8fd3c7b-0493-43e4-9fdb-cd96c7926aa9)
 
-
+* Go [up](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/wiki/Art#page-content).
 
 # **Sprites**
 The used sprites and spritesheets for the game are [here](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/tree/main/Art/Spritesheets).
+
+* Go [up](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/wiki/Art#page-content).
 
 # **Level Art**
