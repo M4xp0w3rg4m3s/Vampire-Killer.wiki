@@ -47,15 +47,16 @@ Konami started the development of the game for the MSX2 system in 1985, by the h
 
 Castlevania's release (only in Japan) benefited from the simpler and cheaper proccess it took to duplicate disks for the NES rather than the complicated system for the single-megabyte cartridges for MSX2 and started its marketing shortly before Vampire Killer.
 
-> Vampire Killer
+> Vampire Killer  
 > ![VK Cartdrige](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/69b13816-dc9a-41bf-bcaf-d452376f3fb6)
 
-> Castlevania
+> Castlevania  
 > ![CASt Cartridge](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/a25eb0a8-3423-4f49-9c7b-733754882a18)
 
 
 Besides, it was the first one to be released outside of Japan, specifically in Europe, but it was not given the saga’s branding, which commenced in 1987 with the Nintendo Entertainment System (NES) version that was also localized in North America.
 
 > Castlevania
-> ![Castlevania](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/ab83079a-6ac0-4230-9208-e4af3f043f14)
+> <img src="https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/ab83079a-6ac0-4230-9208-e4af3f043f14" width="300" height="300">
+
 
