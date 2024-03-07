@@ -57,6 +57,6 @@ Castlevania's release (only in Japan) benefited from the simpler and cheaper pro
 Besides, it was the first one to be released outside of Japan, specifically in Europe, but it was not given the saga’s branding, which commenced in 1987 with the Nintendo Entertainment System (NES) version that was also localized in North America.
 
 > Castlevania
-> <img src="https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/ab83079a-6ac0-4230-9208-e4af3f043f14" width="300" height="300">
+> <img src="https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/ab83079a-6ac0-4230-9208-e4af3f043f14" width="150" height="150">
 
 
