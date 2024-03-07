@@ -13,7 +13,7 @@ With its release in Japan on October 30, 1986 it became the [81st](https://vgsal
 
 # **Technical profile**
 
-The game began its production in 1985 for the MSX it was sold as a cartridge. What was used as a controller was the keyboard from the computer, which used the arrow keys for the movement and jump as well as the space-bar for attacking.
+The game began its production in 1985 for the MSX and it was sold as a cartridge. The controller was the keyboard from the computer, which used the arrow keys for right and left movement, crouching and jumping as well as the space-bar for attacking.
 
 ![Keyboard](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/05aa7c9c-e124-46bc-985a-c6b3996206d2)
 
