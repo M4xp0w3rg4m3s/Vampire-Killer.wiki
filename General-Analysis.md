@@ -27,9 +27,10 @@ The game began its production in 1985 for the MSX and it was sold as a cartridge
 
 ![Keyboard](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/05aa7c9c-e124-46bc-985a-c6b3996206d2)
 
-The MSX was a home computer, born from a colaboration between Microsoft and ASCII Corporation in 1983. It was firstly thought for the Eastern sector, and marketed by Kazuhiko Nishi (vice-president at Microsoft and director at ASCII Corporation). The project was an attempt to create standards among various home computing system manufacturers. Sony was the main manufacturer of MSX systems, which made the console really big in Japan.
+The MSX was a home computer, born from a colaboration between Microsoft and ASCII Corporation in 1983. It was firstly thought for the Eastern sector, and marketed by Kazuhiko Nishi (vice-president at Microsoft and director at ASCII Corporation). The project was an attempt to create standards among various home computing system manufacturers. Sony was the main manufacturer of MSX systems, which made the console really big in Japan.  
 
- <img src="https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/0ac5ed04-a648-443c-9c97-cfdac2b9642c" width="442.5" height="241">
+<img src="https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/0ac5ed04-a648-443c-9c97-cfdac2b9642c" width="442.5" height="241">  
+
 
 The main specifications of the second version of MSX, MSX2, which was the one where Vampire Killer came out, are the following:
 * CPU Zilog Z80A compatible at 3.579 MHz (8-bit)
@@ -50,7 +51,6 @@ For more detailed specifications please visit [here](https://www.msx.org/wiki/MS
 * Go [up](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/wiki/general-Analysis#page-content).
 
 # **History of the Videogame**
-
 
 Konami started the development of the game for the MSX2 system in 1985, by the hands of Nagata Akihiko. Inside Konami, another group entered a parallel development after seeing the potential the game had but taking advantage of the prefered scroll system the FDS/NES had over to that one of MSX2. This group created [Castlevania](https://en.wikipedia.org/wiki/Castlevania_(1986_video_game)) for Nintendo's iconic 8-bit console, which was a simplified version that was aimed at a younger audience.
 
