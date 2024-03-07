@@ -19,7 +19,7 @@ The game began its production in 1985 for the MSX it was sold as a cartridge. Wh
 
 The MSX was a home computer, born from a colaboration between Microsoft and ASCII Corporation in 1983. It was firstly thought for the Eastern sector, and marketed by Kazuhiko Nishi (vice-president at Microsoft and director at ASCII Corporation). The project was an attempt to create standards among various home computing system manufacturers. Sony was the main manufacturer of MSX systems, which made the console really big in Japan.
 
- <img src="https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/0ac5ed04-a648-443c-9c97-cfdac2b9642c" width="442,5" height="241">
+ <img src="https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/0ac5ed04-a648-443c-9c97-cfdac2b9642c" width="442.5" height="241">
 
 The main specifications of the second version of MSX, MSX2, which was the one where Vampire Killer came out, are the following:
 * CPU Zilog Z80A compatible at 3.579 MHz (8-bit)
@@ -43,8 +43,8 @@ For more detailed specifications please visit [here](https://www.msx.org/wiki/MS
 Konami started the development of the game for the MSX2 system in 1985, by the hands of Nagata Akihiko. Inside Konami, another group entered a parallel development after seeing the potential the game had but taking advantage of the prefered scroll system the FDS/NES had over to that one of MSX2. This group created Castlevania for Nintendo's iconic 8-bit console, which was a simplified version that was aimed at a younger audience.
 
 ![NES](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/d85666cf-1a75-4938-9716-06c48c862dd9)
-![MSX2](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/85665c6d-130a-439d-b3d1-9e9856ce5fb9)
-![image](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/d061b0ba-3d8a-49ae-bf63-3910e5f4e91f)
+<img src="https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/85665c6d-130a-439d-b3d1-9e9856ce5fb9" width="187" height="212">
+
 
 
 Castlevania's release (only in Japan) benefited from the simpler and cheaper proccess it took to duplicate disks for the NES rather than the complicated system for the single-megabyte cartridges for MSX2 and started its marketing shortly before Vampire Killer.
