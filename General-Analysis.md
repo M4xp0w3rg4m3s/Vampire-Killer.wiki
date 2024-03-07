@@ -19,10 +19,9 @@ The game was originally being programmed for the MSX but they finally upgraded i
 
 ![Keyboard](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/05aa7c9c-e124-46bc-985a-c6b3996206d2))
 
-
 The MSX was a home computer, born from a colaboration between Microsoft and ASCII Corporation in 1983. It was firstly thought for the Eastern sector, and marketed by Kazuhiko Nishi (vice-president at Microsoft and director at ASCII Corporation). The project was an attempt to create standards among various home computing system manufacturers. Sony was the main manufacturer of MSX systems, which made the console really big in Japan.
 
-![MSX2 Logo](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/41be00f1-94be-445b-958d-a65358fe2bc1)
+![Msx2 logo](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/0ac5ed04-a648-443c-9c97-cfdac2b9642c)
 
 The main specifications of the second version of MSX, MSX2, which was the one where Vampire Killer came out, are the following:
 * CPU Zilog Z80A compatible at 3.579 MHz (8-bit)
