@@ -9,7 +9,7 @@ Vampire Killer, originally Akumajō Dracula in Japanese (which directly translat
 
 This game, alongside with its versions, reached enough popularity to establish a whole different genre inside 2D platformers together with [Metroid (1986)](https://en.wikipedia.org/wiki/Metroid_(video_game)) that added more layers and depth by featuring single large, interconnected maps usually divided in sections. These areas may be locked and usually require certain items such as keys to unlock. There is the possibility that the final room of these maps also includes bosses. Nowadays there are lots of games that share these characteristics and are classified as [Metroidvanias](https://en.wikipedia.org/wiki/Metroidvania).
 
-With its release in Japan on October 30, 1986 it became the 81st best selling game of the year there having sold about 10,000 copies grossing around a total of 200,000$ in that year.
+With its release in Japan on October 30, 1986 it became the [81st](https://vgsales.fandom.com/wiki/1986) best selling game of the year there having sold about 10,000 copies grossing around a total of 200,000$ in that year.
 
 # **Technical profile**
 
