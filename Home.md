@@ -41,7 +41,10 @@ In this game you play Simon Belmont, a descendant of a legendary clan of vampire
 
 
 # **Index**
-1. [**General Analysis**](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/wiki/General-Analysis)
+1. [**General Analysis**](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/wiki/General-Analysis)  
+1.1 [General](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/wiki/General-Analysis#General)
+1.2 [Technical Profile](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/wiki/General-Analysis#Technical-profile)
+1.3 [History of the Videogame](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/wiki/General-Analysis#History-of-the-Videogame)
 2. [**Design**](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/wiki/Design)
 3. [**UI**](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/wiki/UI)
 4. [**Audio**](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/wiki/Audio)  
