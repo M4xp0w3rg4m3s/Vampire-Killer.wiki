@@ -7,6 +7,8 @@
 
 # **Mood Analysis**
 
+Vampire Killer mood is set in a dark and creepy castle with the cold atmosphere of central European territories, in this case Transylvania, from vampire stories such as [Dracula from Bram Stoker](https://en.wikipedia.org/wiki/Dracula). Related to this horror genre style, the game includes several enemies that are very present in popular culture such as the creature from [Frankenstein](https://en.wikipedia.org/wiki/Frankenstein), [Medusa](https://en.wikipedia.org/wiki/Medusa) from Greek mythology and much more. Despite the restricted color palette disponible for the MSX2, the pixel art in Vampire Killer greatly uses contrast between colors to show shadows and objects shapes, as well as difference from the varying backgrounds.
+
 ## Art/Concept Art
 ### Simon Belmont - Main Playable Character
 ![Simon](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/d8140ff3-c275-45cb-9baf-9d4cd1f370d8)
