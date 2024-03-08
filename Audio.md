@@ -132,7 +132,7 @@ This is the music we hear at the authors credits.
 | git status | [09](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Audio/SFX/09.wav) |
 | git status | [10](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Audio/SFX/10.wav) |
 | git status | [11](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Audio/SFX/11.wav) |
-| git status | [12](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Audio/SFX/12.wav) |
+| Get Key    | [12](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Audio/SFX/12.wav) |
 | git status | [13](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Audio/SFX/13.wav) |
 | git status | [14](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Audio/SFX/14.wav) |
 | git status | [15](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Audio/SFX/15.wav) |
@@ -142,7 +142,7 @@ This is the music we hear at the authors credits.
 | git status | [19](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Audio/SFX/19.wav) |
 | +1 Life    | [20](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Audio/SFX/20.wav) |
 | Money      | [21](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Audio/SFX/21.wav) |
-| git status | [22](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Audio/SFX/22.wav) |
+|Heart Falling| [22](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Audio/SFX/22.wav) |
 | git status | [23](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Audio/SFX/23.wav) |
 | git status | [24](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Audio/SFX/24.wav) |
 | git status | [25](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Audio/SFX/25.wav) |
