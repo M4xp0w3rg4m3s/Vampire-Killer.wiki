@@ -121,7 +121,7 @@ This is the music we hear at the authors credits.
 ***
 | Sound | Link |
 | --- | --- |
-| git status | List all new or modified files |
-| git diff | Show file differences that haven't been staged |
+| git status | [01](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Audio/SFX/01.wav) |
+| git diff |  |
 
 * Go [up](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/wiki/Audio#page-content).
