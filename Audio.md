@@ -126,35 +126,13 @@ This is the music we hear at the authors credits.
 | Enter door | [03](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Audio/SFX/03.wav) |
 | Get Hit    | [04](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Audio/SFX/04.wav) |
 | Bat Boss   | [05](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Audio/SFX/05.wav) |
-| git status | [06](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Audio/SFX/06.wav) |
-| git status | [07](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Audio/SFX/07.wav) |
-| git status | [08](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Audio/SFX/08.wav) |
-| git status | [09](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Audio/SFX/09.wav) |
-| git status | [10](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Audio/SFX/10.wav) |
-| git status | [11](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Audio/SFX/11.wav) |
 | Get Key    | [12](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Audio/SFX/12.wav) |
-| git status | [13](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Audio/SFX/13.wav) |
-| git status | [14](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Audio/SFX/14.wav) |
-| git status | [15](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Audio/SFX/15.wav) |
-| git status | [16](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Audio/SFX/16.wav) |
-| git status | [17](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Audio/SFX/17.wav) |
 | Stage Clear| [18](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Audio/SFX/18.wav) |
 | git status | [19](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Audio/SFX/19.wav) |
 | +1 Life    | [20](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Audio/SFX/20.wav) |
 | Money      | [21](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Audio/SFX/21.wav) |
 |Heart Falling| [22](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Audio/SFX/22.wav) |
-| git status | [23](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Audio/SFX/23.wav) |
-| git status | [24](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Audio/SFX/24.wav) |
-| git status | [25](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Audio/SFX/25.wav) |
 | Whip miss  | [26](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Audio/SFX/26.wav) |
 | Whip Hit   | [27](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Audio/SFX/27.wav) |
-| git status | [28](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Audio/SFX/28.wav) |
-| git status | [29](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Audio/SFX/29.wav) |
-| git status | [30](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Audio/SFX/30.wav) |
-| git status | [31](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Audio/SFX/31.wav) |
-| git status | [32](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Audio/SFX/32.wav) |
-| git status | [33](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Audio/SFX/33.wav) |
-| git status | [34](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Audio/SFX/34.wav) |
-| git status | [35](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Audio/SFX/35.wav) |
 
 * Go [up](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/wiki/Audio#page-content).
