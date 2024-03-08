@@ -164,12 +164,12 @@ The used sprites and spritesheets for the game are [here](https://github.com/M4x
 
 | Images  | Description |
 | ------------- | ------------- |
-| ![Stage 1](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/b5bdf6d4-f2d6-4ea8-b3e8-61a6a19100df)  | Stage 1  |
-| ![Stage 2](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/6991c464-d1ce-41e0-9712-f11830aeaaab)  | Stage 2  |
-| ![Stage 3](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/c639f0e4-1653-4cb7-add0-305634b7b6af)  | Stage 3  |
-| ![Stage 4](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/5f559bf6-c170-4911-9bf6-1263e65278b1)  | Stage 4  |
-| ![Stage 5](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/883e97b8-f13d-4fdd-b3de-fbf853819bb8)  | Stage 5  |
-| ![Stage 6](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/82532e25-e170-4a17-ac45-b2cbeea14d8f)  | Stage 6  |
-| ![Stage 7](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/79b5b174-d2e9-486b-a5f7-eb44f8a0a003)  | Stage 7  |
+| ![Stage 1](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/b5bdf6d4-f2d6-4ea8-b3e8-61a6a19100df) |  Stage 1  |
+| ![Stage 2](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/6991c464-d1ce-41e0-9712-f11830aeaaab) |  Stage 2  |
+| ![Stage 3](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/c639f0e4-1653-4cb7-add0-305634b7b6af) |  Stage 3  |
+| ![Stage 4](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/5f559bf6-c170-4911-9bf6-1263e65278b1) |  Stage 4  |
+| ![Stage 5](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/883e97b8-f13d-4fdd-b3de-fbf853819bb8) |  Stage 5  |
+| ![Stage 6](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/82532e25-e170-4a17-ac45-b2cbeea14d8f) |  Stage 6  |
+| ![Stage 7](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/439497e2-8b8c-495b-a8ee-6bd12256d362) |  Stage 7  |
 
 * Go [up](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/wiki/Art#page-content).
