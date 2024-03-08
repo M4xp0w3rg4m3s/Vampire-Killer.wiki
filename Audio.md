@@ -122,6 +122,15 @@ This is the music we hear at the authors credits.
 | Sound | Link |
 | --- | --- |
 | git status | [01](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Audio/SFX/01.wav) |
-| git diff |  |
+| git diff | [02](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Audio/SFX/02.wav) |
+| git status | [03](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Audio/SFX/03.wav) |
+| git status | [04](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Audio/SFX/04.wav) |
+| git status | [05](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Audio/SFX/05.wav) |
+| git status | [01](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Audio/SFX/01.wav) |
+| git status | [01](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Audio/SFX/01.wav) |
+| git status | [01](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Audio/SFX/01.wav) |
+| git status | [01](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Audio/SFX/01.wav) |
+| git status | [01](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Audio/SFX/01.wav) |
+| git status | [01](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Audio/SFX/01.wav) |
 
 * Go [up](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/wiki/Audio#page-content).
