@@ -161,3 +161,15 @@ The used sprites and spritesheets for the game are [here](https://github.com/M4x
 * Go [up](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/wiki/Art#page-content).
 
 # **Level Art**
+
+| Images  | Description |
+| ------------- | ------------- |
+| Content Cell  | Stage 1  |
+| Content Cell  | Stage 2  |
+| Content Cell  | Stage 3  |
+| Content Cell  | Stage 4  |
+| Content Cell  | Stage 5  |
+| Content Cell  | Stage 6  |
+| Content Cell  | Stage 7  |
+
+* Go [up](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/wiki/Art#page-content).
