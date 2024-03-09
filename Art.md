@@ -163,7 +163,7 @@ The used sprites and spritesheets for the game are [here](https://github.com/M4x
 # **Level Art**
 
 | Image & Analysis  | Stage |
-| ------------- | ------------- |
+| ------------- | :---: |
 | ![Stage 1](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/b5bdf6d4-f2d6-4ea8-b3e8-61a6a19100df) |  **1**  |
 Stage 1 can be divided in five areas separated by doors. The first one and where the game starts in is the Castle's garden, a section that includes the drawing of green trees in the background as well as white mossy statues on the foreground and a big entrance door to the castle. It connects the introduction scene where Simon enters the yard to where the action will start. |  **1**  |
 The following section has wide columns, blocky red windows, large red curtains and a teared age-worn detailed white wallpaper that serve as a background that conects and has enough contrast to the yellow blocks that are in the foreground for the player to interact with for the whole stage. A secret room can also be unlocked by destroying one of these blocks that will lead tho unlocking the next area's door. |  **1**  |
