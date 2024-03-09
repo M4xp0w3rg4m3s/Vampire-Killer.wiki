@@ -18,3 +18,4 @@
 |UP, DOWN| Activates the hourglass.|
 |UP+LEFT/RIGHT| Throw blessed water.|
 |DOWN,UP| Enter a portal in stage 12.|
+* Go [up](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/wiki/Design#page-content).
