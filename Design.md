@@ -9,3 +9,12 @@
 # **Analysis of each level**
 # **Gameplay**
 # **Controls**
+| Key | Description |
+| --- | --- |
+|F1| Pauses the game.|
+|F2| Shows a map of the stage (the map item required).|
+|UP| Jump, Climb stairs.|
+|SPACE| Strike with your weapon.|
+|UP, DOWN| Activates the hourglass.|
+|UP+LEFT/RIGHT| Throw blessed water.|
+|DOWN,UP| Enter a portal in stage 12.|
