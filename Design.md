@@ -6,6 +6,7 @@
 
 
 # **Narrative Structure**
+You are young Simon, who has just entered Dracula's Satanic Castle. The world of Dransylvania is in trouble, and you are the one to set it right. You have to fight your way through 18 stages of demons to where Dracula is hiding. Once you have destroyed Dracula, the evil force behind all the trouble will show up, attempting to destroy you! Destroy this menace, and Dransylvania will return to it's happy days after a wait of hundreds of years.
 # **Analysis of each level**
 # **Gameplay**
 # **Controls**
