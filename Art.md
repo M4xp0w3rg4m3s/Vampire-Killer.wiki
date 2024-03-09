@@ -179,10 +179,9 @@ Stage 4 can be divided in 3 different zones. The first section is set on a cave 
 After getting out of the cave, a new section with blue bakcground and what seem as mountains in the distance is presented. In this section, water tides  and destroyed detailed gray and blue columns that come from there are seen through the horizon. There are also some columns that connect at the top with a furnished silver arch. |  **Stage 4**  |
 Finally, the section that leads to the creature boss, has blue bricks that decrease in size the taller they go as the background, columns with the same color and black doors that connect different rooms in a laberinthic way. The final room shares the same big bricks and aesthetics of the last section but adding two new blue and red columns with the same pattern from the ones of the second section |  **Stage 4**  |
 | ![Stage 5](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/883e97b8-f13d-4fdd-b3de-fbf853819bb8) |  **Stage 5**  |
-Stage 5 can also be divided in 3 different zones.  |  **Stage 5**  |
-asd |  **Stage 5**  |
-asd |  **Stage 5**  |
-| ------------- | ------------- |
+Stage 5 can also be divided in 3 different zones. The stage starts off in what seems as a catacomb and the place where prisoners have been retained, this due to the fact that there are piles of bones and skulls, hanged skelletons, hanging handcuffs and red jail doors in the background. The back wall is made from big square blocks of light gray rock and some striped gray columns. The interactable floors and walls are made from big natural brown rocks in all the stage. |  **Stage 5**  |
+The second section's background is made of natural grey rocks that vary in size and includes the same columns of the previous sections, black windows, some red coffins with a cross, shelves full of potions with different colors and sizes an finally what seems as a mummified body which its being experimented with. |  **Stage 5**  |
+Before arriving to the boss section, another bit of catacombs is seen, but later the background changes to dark grey rohumbuses that form the back walls, the columns change to have a detailed pattern and a shiny silver color. There are also paintings of dracula with and without beard that have silver and gold frames. |  **Stage 5**  |
 | ![Stage 6](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/82532e25-e170-4a17-ac45-b2cbeea14d8f) |  **Stage 6**  |
 | ![Stage 7](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/439497e2-8b8c-495b-a8ee-6bd12256d362) |  **Stage 7**  |
 
