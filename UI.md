@@ -24,5 +24,9 @@ The HUD of the game is always shown in the top part of the screen and in order t
 | ![Key Holder](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/3eaeb414-d45b-485c-9528-272c9fbb2f6f) | This two-spaced white frame will show on the right slot a yellow key (we can only hold one at a time) and on the left one a white key if we have one of them |
 | ![Power up Holder](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/27ad6f33-d8ee-4c02-ab55-97748bc6fa80) | This five slots will show the power-ups we get |
 
+* Go [up](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/wiki/Art#page-content).
 
 # **Sprite sheet of all the UI elements**
+
+
+* Go [up](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/wiki/Art#page-content).
