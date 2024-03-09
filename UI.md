@@ -14,7 +14,7 @@ The HUD of the game is always shown in the top part of the screen and in order t
 
 | Image | Explanation |
 | :----: | ---------- |
-| ![Score](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/30f5c046-ead4-4bbe-a1c1-732fbe4b16b9) | This number shows the score the player has obtained, in this case, killing enemies give different amount of score points that will be reflected in this part of the screen. |
+| <img src="https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/30f5c046-ead4-4bbe-a1c1-732fbe4b16b9" width="194" height="18"> | This number shows the score the player has obtained, in this case, killing enemies give different amount of score points that will be reflected in this part of the screen. |
 | ![Stage](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/30991791-a90d-4ae4-90a5-b3750eb3a38c) | This number shows which of the seven stages the game has the player is in currently |
 | ![Heart number](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/dff4e501-64ae-413e-92ab-d1167d6650e4) | This number shows the number of hearts the player has obtained throughout the game by either defeating monsters, destroying candles or killing the old crane. The number will reset back each time the player dies but has enough hearts to revive. |
 | ![Player number](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/730badd1-5044-4778-b767-18b7f48dfb6d) | This number showst the number of the current player who is playing |
