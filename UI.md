@@ -5,7 +5,8 @@
 
 # **Workflow of Menus**
 # **HUD Analysis**
-We have divided the hud into two sections, But we will go in depth for every icon, number or bar.
+The HUD of the game is always shown in the top part of the screen and in order to explain it, we will divide it and talk about each section.
+![01Prologue](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/89e42302-8778-4bf0-b51c-c66773dfd66f)
 
 ![Top UI](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/348f658a-fd9e-4a92-85d2-efeb88964257)
 
