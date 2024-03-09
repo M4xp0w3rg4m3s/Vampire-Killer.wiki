@@ -9,7 +9,8 @@ The HUD of the game is always shown in the top part of the screen and in order t
 
 ![01Prologue](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/89e42302-8778-4bf0-b51c-c66773dfd66f)
 
-<img src="https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/a6cdbcc0-6eb7-47e9-a8a1-1bb94d93f31d" width="774" height="108">
+| <img src="https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/a6cdbcc0-6eb7-47e9-a8a1-1bb94d93f31d" width="774" height="108"> |
+| :----: |
 
 | Image | Explanation |
 | :----: | ---------- |
