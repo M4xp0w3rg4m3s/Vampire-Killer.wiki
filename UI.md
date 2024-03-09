@@ -28,5 +28,6 @@ The HUD of the game is always shown in the top part of the screen and in order t
 
 # **Sprite sheet of all the UI elements**
 
+You can find all the HUD Spritesheets [here](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/tree/main/Art/Spritesheets/HUD%20Spritesheet).
 
 * Go [up](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/wiki/Art#page-content).
