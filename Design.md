@@ -8,6 +8,8 @@
 # **Narrative Structure**
 In the game you are young Simon, who has just entered Dracula's Satanic Castle. The world of Dransylvania is in trouble, and you are the one to set it right. You have to fight your way through 18 stages of demons to where Dracula is hiding. Once you have destroyed Dracula, the evil force behind all the trouble will show up, attempting to destroy you! Destroy this menace, and Dransylvania will return to it's happy days after a wait of hundreds of years.
 # **Analysis of each level**
+**Stages**
+Vampire Killer has 6 sections with each 3 stages. Every stage has a big key which will open the portal to the next stage. The most keys are hidden inside the weak bricks. Those walls can be broken with any weapon. After 3 stages you have to fight a boss demon. After Dracula, stage 18, the game will start all over again. The enemies are faster and bring your more damage.
 # **Gameplay**
 |Items | Description|
 -- | --
