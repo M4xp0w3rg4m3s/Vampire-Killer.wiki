@@ -29,7 +29,7 @@
 ## Description
 Vampire Killer is an action-platformer game of the Castlevania series produced by [Konami](https://en.wikipedia.org/wiki/Konami) which was originally released in 1986 for the [MSX2](https://en.wikipedia.org/wiki/MSX) and later on in 2014 for [Wii U](https://en.wikipedia.org/wiki/Wii_U) and Microsoft [Windows](https://en.wikipedia.org/wiki/Microsoft_Windows).
 
-In this game you play Simon Belmont, a descendant of a legendary clan of vampire killers and the current bearer of the holy whip "Vampire Killer", who will have to advance through seven stages full of monsters and objects inside Dracula's Castle in Transylvania. After clearing puzzles to unlock the path and defeating each stage’s boss he will have a fierce battle against Dracula himself to vanquish him and put to an end his reign of terror. 
+In this game you play Simon Belmont, a descendant of a legendary clan of vampire killers and the current bearer of the holy whip "Vampire Killer", who will have to advance through seven levels (divided in 18 stages) full of monsters and objects inside Dracula's Castle in Transylvania. After clearing puzzles to unlock the path and defeating monstuous bosses he will have a fierce battle against Dracula himself to vanquish him and put to an end his reign of terror. 
 
 ## Screenshots
 ![image](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/16123f79-5e87-478a-8a93-05f8f705cbf6)
