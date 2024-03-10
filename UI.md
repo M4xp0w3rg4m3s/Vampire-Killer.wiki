@@ -5,8 +5,7 @@
 
 # **Workflow of Menus**
 
-![Workflow Diagram Planning Whiteboard in Purple Blue Modern Professional Style](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/61601f81-8da6-49ab-9a3c-a8f7e599509e)
-
+![Workflow Diagram Planning Whiteboard in Purple Blue Modern Professional Style (1)](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/b92918c7-fca2-4469-adf4-01ba9c01e077)
 
 # **HUD Analysis**
 The HUD of the game is always shown in the top part of the screen and in order to explain it, we will divide it and talk about each section.
