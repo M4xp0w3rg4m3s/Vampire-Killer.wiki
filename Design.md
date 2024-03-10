@@ -28,7 +28,19 @@ Bat|![](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Art/Concept%20
 -- | -- | --
 Bat Boss|![](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Art/Concept%20Art/Bat%20Boss.png)| It has the ability to move freely around the screen and shoot from the distance.
 * Go [up](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/wiki/Design#page-content).
+## **Section 1**
+### **Stages 1**
+|Enemies | Image |Description|
+-- | -- | --
+Zombie|![](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Art/Concept%20Art/Normal%20Enemies/Zombie.png)| This enemy will walk always in the same direction.
+Black Panther|![](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Art/Concept%20Art/Normal%20Enemies/Black%20Panther.png)| This fast enemy will jump towards you and keep running in the same direction.
+Bat|![](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Art/Concept%20Art/Normal%20Enemies/Bat.png)| This enemy is just flying around, he deals damage when it touches you.
 
+### **Boss 1**
+|Character | Image |Description|
+-- | -- | --
+Bat Boss|![](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Art/Concept%20Art/Bat%20Boss.png)| It has the ability to move freely around the screen and shoot from the distance.
+* Go [up](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/wiki/Design#page-content).
 # **Gameplay**
 |Items | Description|
 -- | --
