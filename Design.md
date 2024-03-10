@@ -12,9 +12,11 @@ In the game you are young Simon, who has just entered Dracula's Satanic Castle. 
 
 # **Analysis of each level**
 Vampire Killer has 6 sections with each 3 stages. Every stage has a big key which will open the portal to the next stage. The most keys are hidden inside the weak bricks. Those walls can be broken with any weapon. After 3 stages you have to fight a boss demon. After Dracula, stage 18, the game will start all over again. The enemies are faster and bring your more damage.
+
 |Character | Image |Description|
 -- | -- | --
 Trader|![](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Art/Concept%20Art/Trader.png)| This character exchanges hearts for items, it can be found in several parts of the game.
+
 ## **Section 1**
 ### **Stages 1**
 |Enemies | Image |Description|
@@ -87,17 +89,17 @@ Axe Armor|![](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Art/Conc
 Death|![](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Art/Concept%20Art/Death.png)| It moves freely on the screen, shoots scythes that also move freely.
 * Go [up](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/wiki/Design#page-content).
 
-## **Section 5**
-### **Stages 5**
+## **Section 6**
+### **Stages 6**
 |Enemies | Image |Description|
 -- | -- | --
-Red Skeleton|![](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Art/Concept%20Art/Normal%20Enemies/Skeleton.png)| This enemy will walk and can revive infinetely. 
-Axe Armor|![](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Art/Concept%20Art/Normal%20Enemies/Axe%20Armor.png)| This enemy moves in the X axis and thows axes, has a bit of resistance.
+Bat Boss|![](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Art/Concept%20Art/Bat%20Boss.png)| It has the ability to move freely around the screen and shoot from the distance (It now becomes a common enemy but has less resistance).
 
-### **Boss 5**
+### **Final Boss**
 |Character | Image |Description|
 -- | -- | --
-Death|![](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Art/Concept%20Art/Death.png)| It moves freely on the screen, shoots scythes that also move freely.
+Dracula 1st form|![](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Art/Concept%20Art/Dracula.png)| The final boss is an enemy that teleports around and shoots 3 fireballs per time.
+Dracula 1st form|![](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Art/Concept%20Art/Dracula.png)| The final boss becomes a portrait and throws a big amount of bats for short periods of time. To be defeat it you must hit the gem on the front of Dracula's portrait.
 
 # **Gameplay**
 |Items | Description|
