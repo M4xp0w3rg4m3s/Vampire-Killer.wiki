@@ -37,7 +37,7 @@ Bat|![](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Art/Concept%20
 -- | -- | --
 Knight|![](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Art/Concept%20Art/Normal%20Enemies/Knight.png)| This enemy will walk back and fourth always in the same direction, it has a bit of resistance.
 Ghost|![](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Art/Concept%20Art/Normal%20Enemies/Ghost.png)| This enemy will fly following a sinusoidal function.
-Bat|![](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Art/Concept%20Art/Normal%20Enemies/Bat.png)| This enemy is just flying around, he deals damage when it touches you.
+Slime|![](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Art/Concept%20Art/Normal%20Enemies/Slime.png)| Can appear when hitting candles on the wall, it falls to ground and then follows you.
 
 ### **Boss 1**
 |Character | Image |Description|
