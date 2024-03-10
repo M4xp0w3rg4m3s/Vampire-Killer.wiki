@@ -25,6 +25,8 @@ In the game you are young Simon, who has just entered Dracula's Satanic Castle. 
 # **Analysis of each level**
 Vampire Killer has 6 sections with each 3 stages. Every stage has a big key which will open the portal to the next stage. The most keys are hidden inside the weak bricks. Those walls can be broken with any weapon. After 3 stages you have to fight a boss demon. After Dracula, stage 18, the game will start all over again. The enemies are faster and bring your more damage.
 
+Here we have all the entities of the game sorted on the stages they first appear : 
+
 |Character | Image |Description|
 -- | -- | --
 Trader|![](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Art/Concept%20Art/Trader.png)| This character exchanges hearts for items, it can be found in several parts of the game.
