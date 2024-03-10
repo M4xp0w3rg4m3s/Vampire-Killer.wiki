@@ -128,7 +128,7 @@ In the game we can find the following **objects** :
 
 > **Chests** : You can open them with yellow keys to aquire all sort of items, listed below.
 
-> **Candles on the wall** : Can be broken with your weapon to aquire all sort of items, listed below.
+> **Candles on the wall** : Can be broken with your weapon to aquire all sort of items, listed below. It can also spawn a slime.
 
 |Items | Description|
 -- | --
