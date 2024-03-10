@@ -25,9 +25,9 @@ Bat|![](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Art/Concept%20
 Merman|![](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Art/Concept%20Art/Normal%20Enemies/Merman.png)| This enemy jumps vertically from the water, once in land, they follow you.
 
 ### **Boss 1**
-|Character | Image |Description|
+|Boss | Image |Description|
 -- | -- | --
-Bat Boss|![](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Art/Concept%20Art/Bat%20Boss.png)| It has the ability to move freely around the screen and shoot from the distance.
+Bat|![](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Art/Concept%20Art/Bat%20Boss.png)| It has the ability to move freely around the screen and shoot from the distance.
 
 * Go [up](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/wiki/Design#page-content).
 
