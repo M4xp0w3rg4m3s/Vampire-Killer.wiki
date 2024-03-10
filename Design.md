@@ -24,6 +24,7 @@ Black Panther|![](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Art/
 Bat|![](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Art/Concept%20Art/Normal%20Enemies/Bat.png)| This enemy is just flying around, he deals damage when it touches you.
 
 ### **Boss 1**
+Bat Boss|![](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Art/Concept%20Art/Bat%20Boss.png)| It has the ability to move freely around the screen and shoot from the distance.
 * Go [up](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/wiki/Design#page-content).
 
 # **Gameplay**
