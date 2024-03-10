@@ -51,7 +51,7 @@ Medusa|![](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Art/Concept
 |Enemies | Image |Description|
 -- | -- | --
 Hunchback|![](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Art/Concept%20Art/Normal%20Enemies/Hunchback.png)| This enemy will move jumping, always in the same direction.
-Ghost|![](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Art/Concept%20Art/Normal%20Enemies/Ghost.png)| This enemy will fly following a sinusoidal function.
+Skeleton|![](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Art/Concept%20Art/Normal%20Enemies/Skeleton.png)| This enemy will walk while throwing bones describing a parabolic shot. 
 Slime|![](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Art/Concept%20Art/Normal%20Enemies/Slime.png)| Can appear when hitting candles on the wall, it falls to ground and then follows you.
 Bone Pillar|![](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Art/Concept%20Art/Normal%20Enemies/Bone%20Pillar.png)| It does not move, shoots fireballs in both directions of the X axis.
 
