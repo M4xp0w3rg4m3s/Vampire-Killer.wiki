@@ -73,6 +73,32 @@ White Dragon|![](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Art/C
 -- | -- | --
 The Creature|![](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Art/Concept%20Art/The%20Creature.png)| It moves back and forth and shoots **Hunchbacks** at you, has resistance.
 * Go [up](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/wiki/Design#page-content).
+
+## **Section 5**
+### **Stages 5**
+|Enemies | Image |Description|
+-- | -- | --
+Red Skeleton|![](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Art/Concept%20Art/Normal%20Enemies/Skeleton.png)| This enemy will walk and can revive infinetely. 
+Axe Armor|![](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Art/Concept%20Art/Normal%20Enemies/Axe%20Armor.png)| This enemy moves in the X axis and thows axes, has a bit of resistance.
+
+### **Boss 5**
+|Character | Image |Description|
+-- | -- | --
+Death|![](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Art/Concept%20Art/Death.png)| It moves freely on the screen, shoots scythes that also move freely.
+* Go [up](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/wiki/Design#page-content).
+
+## **Section 5**
+### **Stages 5**
+|Enemies | Image |Description|
+-- | -- | --
+Red Skeleton|![](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Art/Concept%20Art/Normal%20Enemies/Skeleton.png)| This enemy will walk and can revive infinetely. 
+Axe Armor|![](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Art/Concept%20Art/Normal%20Enemies/Axe%20Armor.png)| This enemy moves in the X axis and thows axes, has a bit of resistance.
+
+### **Boss 5**
+|Character | Image |Description|
+-- | -- | --
+Death|![](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Art/Concept%20Art/Death.png)| It moves freely on the screen, shoots scythes that also move freely.
+
 # **Gameplay**
 |Items | Description|
 -- | --
