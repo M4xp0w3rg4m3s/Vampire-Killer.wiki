@@ -22,7 +22,7 @@ The HUD of the game is always shown in the top part of the screen and in order t
 | ![Enemy life](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/a0c8bdc7-a6ed-4059-a6e6-633be6fef0c9) | This bar shows the life of the boss you are fighting. When you are not on a bossfight it stays at full health |
 | ![Current Object](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/b03bc01e-e7eb-4fef-a7c6-de638dde2d7c) | This red frame will hold inside whatever weapon we are using. That includes the chain, the axe, the knife and the cross. When this slot is empty it means we are using the "Vampire Killer", Simon's inhereted whip |
 | ![Key Holder](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/3eaeb414-d45b-485c-9528-272c9fbb2f6f) | This two-spaced white frame will show on the right slot a yellow key (we can only hold one at a time) and on the left one a white key if we have one of them |
-| ![Power up Holder](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/27ad6f33-d8ee-4c02-ab55-97748bc6fa80) | This five slots will show the power-ups we get |
+| ![Power up Holder](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/assets/156011390/27ad6f33-d8ee-4c02-ab55-97748bc6fa80) | This five slots will show the power-ups we get and they will show staticly if they are wearabe objects such as shields or only appear for a few seconds if they are hearts or one use only. |
 
 * Go [up](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/wiki/Art#page-content).
 
