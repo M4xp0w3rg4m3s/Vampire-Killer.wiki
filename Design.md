@@ -99,7 +99,7 @@ Bat Boss|![](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Art/Conce
 |Character | Image |Description|
 -- | -- | --
 Dracula 1st form|![](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Art/Concept%20Art/Dracula.png)| The final boss is an enemy that teleports around and shoots 3 fireballs per time.
-Dracula 1st form|![](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Art/Concept%20Art/Dracula.png)| The final boss becomes a portrait and throws a big amount of bats for short periods of time. To be defeat it you must hit the gem on the front of Dracula's portrait.
+Dracula 2nd form|![](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Art/Audio%20Trigger%20Screenshots/13%20Black%20Knight.png)| The final boss becomes a portrait and throws a big amount of bats for short periods of time. To be defeat it you must hit the gem on the front of Dracula's portrait.
 
 # **Gameplay**
 |Items | Description|
