@@ -35,8 +35,8 @@ Bat Boss|![](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Art/Conce
 ### **Stages 2**
 |Enemies | Image |Description|
 -- | -- | --
-Zombie|![](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Art/Concept%20Art/Normal%20Enemies/Zombie.png)| This enemy will walk always in the same direction.
-Black Panther|![](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Art/Concept%20Art/Normal%20Enemies/Black%20Panther.png)| This fast enemy will jump towards you and keep running in the same direction.
+Knight|![](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Art/Concept%20Art/Normal%20Enemies/Knight.png)| This enemy will walk back and fourth always in the same direction, it has a bit of resistance.
+Ghost|![](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Art/Concept%20Art/Normal%20Enemies/Ghost.png)| This enemy will fly following a sinusoidal function.
 Bat|![](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Art/Concept%20Art/Normal%20Enemies/Bat.png)| This enemy is just flying around, he deals damage when it touches you.
 
 ### **Boss 1**
