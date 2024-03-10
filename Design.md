@@ -64,7 +64,8 @@ Mummy|![](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Art/Concept%
 ### **Stages 4**
 |Enemies | Image |Description|
 -- | -- | --
-Hunchback|![](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Art/Concept%20Art/Normal%20Enemies/Hunchback.png)| This enemy will move jumping, following you.
+Red Merman|![](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Art/Concept%20Art/Normal%20Enemies/Merman.png)| This enemy jumps vertically from the water, once in land, they follow you. It also shoots fireballs.
+Eagle|![](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Art/Concept%20Art/Normal%20Enemies/Eagle.png)| This enemy flies above you and throws a **Hunchback** to you.
 Skeleton|![](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Art/Concept%20Art/Normal%20Enemies/Skeleton.png)| This enemy will walk while throwing bones describing a parabolic shot. 
 Raven|![](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Art/Concept%20Art/Normal%20Enemies/Raven.png)| Flies at you with mostly unpredictable movement and speed.
 
