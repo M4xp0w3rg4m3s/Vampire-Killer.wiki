@@ -150,6 +150,14 @@ Hourglass | Freezes the enemies for a while, consumes 5 hearts.
 Blessed Water | Destructive water, consumes 5 hearts.
 Candle | Marks the weak bricks.
 
+### Collisions
+There are 3 main types of collision in the game : 
+* Stairs : Contact enables moving in Y direction. (Light Blue)
+* Fake wall : Solid collision that disappears when hit by a weapon (Turquoise)
+* Floor : Solid collision (Dark Blue)
+
+![](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Art/Collisions.png)
+
 * Go [up](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/wiki/Design#page-content).
 
 # **Controls**
