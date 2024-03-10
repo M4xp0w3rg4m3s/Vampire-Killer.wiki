@@ -116,6 +116,13 @@ Dracula 2nd form|![](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/A
 * Go [up](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/wiki/Design#page-content).
 
 # **Gameplay**
+In the game we can find the following objects : 
+> Stairs : You can use them to move to upper or lower grounds.
+> Fake walls : You can destroy them to access secret areas.
+> Doors : Can be used to access other stages.
+> Boss door : It is used to access the boss stage, can only be used with a white key.
+> Chests : You can open them with yellow keys to aquire all sort of items, listed below.
+> Candles on the wall : Can be broken with your weapon to aquire all sort of items, listed below.
 |Items | Description|
 -- | --
 Cross of Doom | Destroys all the enemies in a room.
