@@ -66,13 +66,12 @@ Mummy|![](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Art/Concept%
 -- | -- | --
 Red Merman|![](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Art/Concept%20Art/Normal%20Enemies/Merman.png)| This enemy jumps vertically from the water, once in land, they follow you. It also shoots fireballs.
 Eagle|![](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Art/Concept%20Art/Normal%20Enemies/Eagle.png)| This enemy flies above you and throws a **Hunchback** to you.
-Skeleton|![](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Art/Concept%20Art/Normal%20Enemies/Skeleton.png)| This enemy will walk while throwing bones describing a parabolic shot. 
-Raven|![](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Art/Concept%20Art/Normal%20Enemies/Raven.png)| Flies at you with mostly unpredictable movement and speed.
+White Dragon|![](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Art/Concept%20Art/Normal%20Enemies/White%20Dragon.png)| It moves as a snake with the tail attached to the wall, Shoots fireballs.
 
 ### **Boss 4**
 |Character | Image |Description|
 -- | -- | --
-Mummy|![](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Art/Concept%20Art/Mummy.png)| Two of them appear, they move back and forth, have resistance and throws bands at you.
+The Creature|![](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Art/Concept%20Art/The%20Creature.png)| It moves back and forth and shoots **Hunchbacks** at you, has resistance.
 * Go [up](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/wiki/Design#page-content).
 # **Gameplay**
 |Items | Description|
