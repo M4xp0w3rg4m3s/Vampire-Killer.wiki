@@ -14,11 +14,14 @@ In the game you are young Simon, who has just entered Dracula's Satanic Castle. 
 Vampire Killer has 6 sections with each 3 stages. Every stage has a big key which will open the portal to the next stage. The most keys are hidden inside the weak bricks. Those walls can be broken with any weapon. After 3 stages you have to fight a boss demon. After Dracula, stage 18, the game will start all over again. The enemies are faster and bring your more damage.
 
 ## **Section 1**
+### **Stages**
 |Enemies | Image |Description|
 -- | -- | --
 Zombie|![](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Art/Concept%20Art/Normal%20Enemies/Zombie.png)| This enemy will walk always in the same direction.
 Black Panther|![](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Art/Concept%20Art/Normal%20Enemies/Black%20Panther.png)| This fast enemy will jump towards you and keep running in the same direction.
+Bat|![](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Art/Concept%20Art/Normal%20Enemies/Bat.png)| This enemy is just flying around, he deals damage when it touches you.
 
+### **Boss 1**
 * Go [up](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/wiki/Design#page-content).
 
 # **Gameplay**
