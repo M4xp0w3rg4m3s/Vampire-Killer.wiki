@@ -16,6 +16,7 @@ Vampire Killer has 6 sections with each 3 stages. Every stage has a big key whic
 ## **Section 1**
 |Enemies | Image |Description|
 -- | -- | --
+Zombie|![](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Art/Concept%20Art/Normal%20Enemies/Zombie.png)| This enemy will walk always in the same direction.
 Black Panther|![](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Art/Concept%20Art/Normal%20Enemies/Black%20Panther.png)| This fast enemy will jump towards you and keep running in the same direction.
 
 * Go [up](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/wiki/Design#page-content).
