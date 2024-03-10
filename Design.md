@@ -50,15 +50,28 @@ Medusa|![](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Art/Concept
 ### **Stages 3**
 |Enemies | Image |Description|
 -- | -- | --
-Hunchback|![](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Art/Concept%20Art/Normal%20Enemies/Hunchback.png)| This enemy will move jumping, always in the same direction.
+Hunchback|![](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Art/Concept%20Art/Normal%20Enemies/Hunchback.png)| This enemy will move jumping, following you.
 Skeleton|![](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Art/Concept%20Art/Normal%20Enemies/Skeleton.png)| This enemy will walk while throwing bones describing a parabolic shot. 
-Slime|![](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Art/Concept%20Art/Normal%20Enemies/Slime.png)| Can appear when hitting candles on the wall, it falls to ground and then follows you.
-Bone Pillar|![](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Art/Concept%20Art/Normal%20Enemies/Bone%20Pillar.png)| It does not move, shoots fireballs in both directions of the X axis.
+Raven|![](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Art/Concept%20Art/Normal%20Enemies/Raven.png)| Flies at you with mostly unpredictable movement and speed.
 
 ### **Boss 3**
 |Character | Image |Description|
 -- | -- | --
-Medusa|![](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Art/Concept%20Art/Medusa.png)| Its head starts flying when near, lays snakes on the ground.
+Mummy|![](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Art/Concept%20Art/Mummy.png)| Two of them appear, they move back and forth, have resistance and throws bands at you.
+* Go [up](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/wiki/Design#page-content).
+
+## **Section 4**
+### **Stages 4**
+|Enemies | Image |Description|
+-- | -- | --
+Hunchback|![](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Art/Concept%20Art/Normal%20Enemies/Hunchback.png)| This enemy will move jumping, following you.
+Skeleton|![](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Art/Concept%20Art/Normal%20Enemies/Skeleton.png)| This enemy will walk while throwing bones describing a parabolic shot. 
+Raven|![](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Art/Concept%20Art/Normal%20Enemies/Raven.png)| Flies at you with mostly unpredictable movement and speed.
+
+### **Boss 4**
+|Character | Image |Description|
+-- | -- | --
+Mummy|![](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/blob/main/Art/Concept%20Art/Mummy.png)| Two of them appear, they move back and forth, have resistance and throws bands at you.
 * Go [up](https://github.com/M4xp0w3rg4m3s/Vampire-Killer/wiki/Design#page-content).
 # **Gameplay**
 |Items | Description|
