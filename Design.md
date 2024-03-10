@@ -123,6 +123,7 @@ In the game we can find the following objects :
 > Boss door : It is used to access the boss stage, can only be used with a white key.
 > Chests : You can open them with yellow keys to aquire all sort of items, listed below.
 > Candles on the wall : Can be broken with your weapon to aquire all sort of items, listed below.
+
 |Items | Description|
 -- | --
 Cross of Doom | Destroys all the enemies in a room.
